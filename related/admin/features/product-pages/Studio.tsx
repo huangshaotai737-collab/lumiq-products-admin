@@ -20,9 +20,9 @@ const sizes = { desktop: 1440, tablet: 820, mobile: 390 };
 const actions: Values = {
   save: "已儲存草稿",
   submit: "已提交審核",
-  publish: "已發佈至本機",
+  publish: "已發佈至產品站",
   restore: "已還原為草稿",
-  rollback: "已回滾本機版本",
+  rollback: "已回滾產品站版本",
   initial: "原始版本",
 };
 const groups = [
@@ -195,14 +195,14 @@ export default function Studio({ initial }: { initial: Workspace }) {
     if (busy) return;
     if (
       action === "publish" &&
-      !confirm("發佈全部頁面與語言的已審核變更至本機？")
+      !confirm("發佈全部頁面與語言的已審核變更至產品站？")
     )
       return;
     if (
       (action === "rollback" || action === "restore") &&
       !confirm(
         "將所有產品與配件頁" +
-          (action === "rollback" ? "回滾並發佈至本機" : "還原為草稿") +
+          (action === "rollback" ? "回滾並發佈至產品站" : "還原為草稿") +
           "，確認使用版本 " +
           target +
           "？",
@@ -347,7 +347,7 @@ export default function Studio({ initial }: { initial: Workspace }) {
         )}
       </div>
       <div className="lqLine lqInfo">
-        <span>本機工作區 · 全部頁面共 {changed} 項變更</span>
+        <span>產品工作區 · 全部頁面共 {changed} 項變更</span>
         <input
           placeholder="版本備註（選填）"
           maxLength={100}

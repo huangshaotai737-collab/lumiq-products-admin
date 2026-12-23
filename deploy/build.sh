@@ -9,6 +9,4 @@ for app in admin products; do
 done
 node scripts/sync-platform-contracts.mjs --check
 (cd related/admin && npm test)
-for app in admin products; do
-  (cd "related/$app" && node --env-file="$conf/$app.env" node_modules/next/dist/bin/next build --webpack)
-done
+node deploy/build-apps.mjs "$conf"
