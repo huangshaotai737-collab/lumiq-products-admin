@@ -1,0 +1,65 @@
+{
+  "zh": {
+    "toy": "每一種心情，都有陪伴",
+    "tablet": "認識六位小夥伴",
+    "subtitle": "六個小小自己，陪你一起長大",
+    "traits": [
+      "情緒力",
+      "自制力",
+      "專注計畫力",
+      "記憶力",
+      "彈性力",
+      "社交力"
+    ],
+    "quotes": [
+      "小小的事，我也會放在心上。",
+      "外面慢慢的，心裡忙忙的。",
+      "好多事想做，我們先選一個。",
+      "你說過的小事，我想好好記得。",
+      "其實有點怕，但我願意試試看。",
+      "我替你留了位子，也想替自己留一個。"
+    ]
+  },
+  "ja": {
+    "toy": "どんな気持ちにも、寄り添う仲間",
+    "tablet": "6人の仲間を紹介します",
+    "subtitle": "一緒に成長する、小さな仲間たち",
+    "traits": [
+      "気持ちを知る力",
+      "自制心",
+      "集中力と計画性",
+      "記憶力",
+      "柔軟な考え方",
+      "人とつながる力"
+    ],
+    "quotes": [
+      "小さなことも大切にするよ。",
+      "のんびり見えても、心は大忙し。",
+      "まずはひとつ選んでみよう。",
+      "話してくれたこと、覚えていたいな。",
+      "少し怖いけど、やってみるよ。",
+      "きみの隣に、ぼくの席もあるかな。"
+    ]
+  },
+  "en": {
+    "toy": "A friend for every feeling",
+    "tablet": "Meet the six little hearts",
+    "subtitle": "Six companions to grow with every child",
+    "traits": [
+      "Understanding emotions",
+      "Self-control",
+      "Focus & planning",
+      "Memory",
+      "Flexible thinking",
+      "Connecting with others"
+    ],
+    "quotes": [
+      "Even the little things matter to me.",
+      "Quiet outside, busy inside.",
+      "Let’s pick one thing to try first.",
+      "I want to remember what you told me.",
+      "I’m a little scared, but I’ll try.",
+      "I saved you a seat. Can I sit with you?"
+    ]
+  }
+}

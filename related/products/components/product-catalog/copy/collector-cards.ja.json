@@ -1,0 +1,96 @@
+[
+  {"kind": "accessoryHero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "variant": "crumbs2", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "製品一覧"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "accessories", "tag": "button", "to": "friends", "text": "LUMIQ Friends グッズ"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LUMIQ コレクションカード"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ACC-03-G01", "variant": "mainImage10", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ACC-03-G01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G01", "index": 0, "label": "画像 1", "variant": "thumbnail11", "text": "ACC-03-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G02", "index": 1, "label": "画像 2", "variant": "thumbnail12", "text": "ACC-03-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G03", "index": 2, "label": "画像 3", "variant": "thumbnail9", "text": "ACC-03-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G04", "index": 3, "label": "画像 4", "variant": "thumbnail10", "text": "ACC-03-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "近日発売"},
+        {"kind": "name", "tag": "h1", "variant": "name2", "text": "LUMIQ コレクションカード", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · "}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "6人のLUMIQ Friendsを集める、両面デザインの全228枚。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "価格未定"},
+          {"kind": "release", "tag": "span", "text": "発売前・2027年発売予定"}
+        ]},
+        {"kind": "facts", "tag": "div", "children": [
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "枚数"},
+            {"kind": "value", "tag": "span", "text": "228"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "カードサイズ"},
+            {"kind": "value", "tag": "span", "text": "63 × 88 mm"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "対応製品"},
+            {"kind": "value", "tag": "span", "text": "LUMIQ Friends"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "数量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "カートに入れる"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "accessoryFeatures", "tag": "section", "children": [
+    {"kind": "accessoryRow", "tag": "div", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-03-C01", "variant": "accessoryImage3", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "ACC-03-C01 · 製品イメージ"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "全228枚、集めてみよう"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "6人のLUMIQ Friendsが登場。表も裏も楽しめるデザインです。"}
+      ]}
+    ]},
+    {"kind": "accessoryRow", "tag": "div", "variant": "accessoryRow2", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-03-C02", "variant": "accessoryImage4", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "ACC-03-C02 · 製品イメージ"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "集めて、見せ合って"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "集めたカードを友だちと見せ合いながら、キャラクターの物語を話してみよう。"}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新製品の発売情報を\nいち早くお届け"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "メールアドレス"},
+        {"kind": "email", "tag": "input", "placeholder": "メールアドレス"},
+        {"kind": "join", "tag": "button", "text": "発売のお知らせを受け取る"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "発売情報のみをお送りします。\n配信はいつでも解除できます。"}
+    ]}
+  ]}
+]

@@ -1,0 +1,266 @@
+[
+  {"kind": "intro", "tag": "section", "children": [
+    {"kind": "banner", "tag": "div", "effect": "rv", "children": [
+      {"kind": "eyebrow", "tag": "p", "text": "PRODUCTS"},
+      {"kind": "heading", "tag": "h1", "text": "LUMIQの仲間たち", "children": [
+        {"kind": "seo", "tag": "span", "effect": "sr", "text": " · LUMIQ STUDIO PRODUCTS"}
+      ]},
+      {"kind": "subtitle", "tag": "p", "text": "7つの製品を、ひとつのアカウントと\nひとつのアプリで。"}
+    ]}
+  ]},
+  {"kind": "list", "tag": "section", "children": [
+    {"kind": "filters", "tag": "div", "children": [
+      {"kind": "filter", "tag": "button", "index": 0, "text": "すべて"},
+      {"kind": "filter", "tag": "button", "index": 1, "text": "お子さま向け"},
+      {"kind": "filter", "tag": "button", "index": 2, "text": "すべての世代に"},
+      {"kind": "filter", "tag": "button", "index": 3, "text": "LUMIQ Friends グッズ"}
+    ]},
+    {"kind": "row", "tag": "div", "index": 0, "product": "tablet", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-01", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-01 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "お子さまと保護者に"},
+        {"kind": "product", "tag": "h2", "text": "LumiqTablet"},
+        {"kind": "description", "tag": "p", "text": "物語から始まる学び。\nお子さまが自分で選び、\n保護者がそばで見守れます。"},
+        {"kind": "cardPrice", "tag": "p", "text": "希望小売価格 NT$18,990 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "tablet", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 1, "product": "ola", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-02", "variant": "poster2", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-02 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "あらゆる世代の方に"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOla"},
+        {"kind": "description", "tag": "p", "text": "毎日の予定も、ちょっとしたお手伝いも。\nいつもそばにいる、あなたのパートナー。"},
+        {"kind": "cardPrice", "tag": "p", "text": "希望小売価格 NT$25,990 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 2, "product": "ola-go", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-03", "variant": "poster3", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-03 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "どなたでも、外出先でも"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOlaGo"},
+        {"kind": "description", "tag": "p", "text": "Olaと過ごす時間を、\n家の外にも。"},
+        {"kind": "cardPrice", "tag": "p", "text": "希望小売価格 NT$4,490 · LumiqOlaに付属 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola-go", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 3, "product": "nest", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-04", "variant": "poster4", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-04 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "家族で共有する毎日に"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOrb"},
+        {"kind": "description", "tag": "p", "text": "家族の毎日がひとつに集まる\nみんなの掲示板。"},
+        {"kind": "cardPrice", "tag": "p", "text": "希望小売価格 NT$8,990 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "nest", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 4, "product": "band", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-05", "variant": "poster5", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-05 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "家族の様子が気になる方に"},
+        {"kind": "product", "tag": "h2", "text": "LumiqBand"},
+        {"kind": "description", "tag": "p", "text": "活動と休息のリズムを知って、\n家族に合った一日の過ごし方を。"},
+        {"kind": "cardPrice", "tag": "p", "text": "価格未定 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "band", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 5, "product": "toy", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-06", "variant": "poster6", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-06 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "お子さまに"},
+        {"kind": "product", "tag": "h2", "text": "LumiqToy"},
+        {"kind": "description", "tag": "p", "text": "LUMIQ Friendsの仲間たちが、おしゃべりできるぬいぐるみに。"},
+        {"kind": "cardPrice", "tag": "p", "text": "希望小売価格 NT$1,590 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "toy", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 6, "product": "print", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-07", "variant": "poster7", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "PRD-07 · 製品イメージ"},
+          {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "残しておきたい物語に"},
+        {"kind": "product", "tag": "h2", "text": "LumiqPrint"},
+        {"kind": "description", "tag": "p", "text": "あなただけの物語を、\n手に取れる一冊に。"},
+        {"kind": "cardPrice", "tag": "p", "text": "NT$1,399 · 2027年発売予定"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "print", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]},
+    {"kind": "accessoriesGrid", "tag": "div", "children": [
+      {"kind": "accessoryCard", "tag": "button", "index": 0, "to": "friends/pouch", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-01-CARD", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-01-CARD · 製品イメージ"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "OlaGo ぬいぐるみポーチ"},
+          {"kind": "accessoryByline", "tag": "span", "text": "OlaGoとお出かけ"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "価格未定"},
+          {"kind": "accessoryDate", "tag": "span", "text": "2027年発売予定"},
+          {"kind": "accessoryCta", "tag": "span", "text": "詳しく見る"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 1, "to": "friends/playing-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-02-CARD", "variant": "cover2", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-02-CARD · 製品イメージ"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ トランプ"},
+          {"kind": "accessoryByline", "tag": "span", "text": "家族みんなで遊べるトランプ"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "価格未定"},
+          {"kind": "accessoryDate", "tag": "span", "text": "2027年発売予定"},
+          {"kind": "accessoryCta", "tag": "span", "text": "詳しく見る"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 2, "to": "friends/collector-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-03-CARD", "variant": "cover3", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-03-CARD · 製品イメージ"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ コレクションカード"},
+          {"kind": "accessoryByline", "tag": "span", "text": "6人の仲間が登場する全228枚"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "価格未定"},
+          {"kind": "accessoryDate", "tag": "span", "text": "2027年発売予定"},
+          {"kind": "accessoryCta", "tag": "span", "text": "詳しく見る"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 3, "to": "friends/emotion-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-04-CARD", "variant": "cover4", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-04-CARD · 製品イメージ"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ きもちカード"},
+          {"kind": "accessoryByline", "tag": "span", "text": "気持ちを話す52枚のカード"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "価格未定"},
+          {"kind": "accessoryDate", "tag": "span", "text": "2027年発売予定"},
+          {"kind": "accessoryCta", "tag": "span", "text": "詳しく見る"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "comparison", "tag": "section", "children": [
+    {"kind": "compareWrap", "tag": "div", "children": [
+      {"kind": "compareTitle", "tag": "h2", "text": "あなたに合うのはどれ？"},
+      {"kind": "scroll", "tag": "div", "children": [
+        {"kind": "grid", "tag": "div", "children": [
+          {"kind": "columns", "tag": "div", "children": [
+            {"kind": "column", "tag": "span", "text": "製品"},
+            {"kind": "column", "tag": "span", "text": "おすすめの方"},
+            {"kind": "column", "tag": "span", "text": "価格"},
+            {"kind": "column", "tag": "span", "text": "使う場所・場面"},
+            {"kind": "column", "tag": "span", "text": "できること"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 0, "product": "tablet", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "cell", "tag": "span", "text": "3歳以上のお子さまと保護者"},
+            {"kind": "rowPrice", "tag": "span", "text": "希望小売価格 NT$18,990"},
+            {"kind": "cell", "tag": "span", "text": "自宅"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "保護者が見守る、物語から始まる学び"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 1, "product": "ola", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "cell", "tag": "span", "text": "全年齢"},
+            {"kind": "rowPrice", "tag": "span", "text": "希望小売価格 NT$25,990"},
+            {"kind": "cell", "tag": "span", "text": "自宅"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "会話、気持ちのサポート、予定の通知と管理"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 2, "product": "ola-go", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "cell", "tag": "span", "text": "どなたでも"},
+            {"kind": "rowPrice", "tag": "span", "text": "希望小売価格 NT$4,490 · LumiqOlaに付属"},
+            {"kind": "cell", "tag": "span", "text": "お出かけ先"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "仲間とお出かけ。大音量のSOSアラーム付き"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 3, "product": "nest", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "cell", "tag": "span", "text": "家族みんな"},
+            {"kind": "rowPrice", "tag": "span", "text": "希望小売価格 NT$8,990"},
+            {"kind": "cell", "tag": "span", "text": "キッチン"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "AIによる献立作成と家族の予定管理"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 4, "product": "band", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "cell", "tag": "span", "text": "どなたでも"},
+            {"kind": "rowPrice", "tag": "span", "text": "価格未定"},
+            {"kind": "cell", "tag": "span", "text": "手首に装着"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "睡眠と活動を記録し、夕食の献立に反映"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 5, "product": "toy", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "cell", "tag": "span", "text": "3歳以上のお子さま"},
+            {"kind": "rowPrice", "tag": "span", "text": "希望小売価格 NT$1,590"},
+            {"kind": "cell", "tag": "span", "text": "遊びの時間"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "おしゃべりできるぬいぐるみ"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 6, "product": "print", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "cell", "tag": "span", "text": "お子さまと保護者"},
+            {"kind": "rowPrice", "tag": "span", "text": "NT$1,399"},
+            {"kind": "cell", "tag": "span", "text": "本棚"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "物語をハードカバーの一冊に"}
+          ]},
+          {"kind": "rule", "tag": "div"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新製品の発売情報を\nいち早くお届け"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "メールアドレス"},
+        {"kind": "email", "tag": "input", "placeholder": "メールアドレス"},
+        {"kind": "join", "tag": "button", "text": "発売のお知らせを受け取る"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "発売情報のみをお送りします。\n配信はいつでも解除できます。"}
+    ]}
+  ]}
+]

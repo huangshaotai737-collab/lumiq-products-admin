@@ -1,0 +1,409 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "製品一覧"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOla"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "OLA-G01", "variant": "mainImage2", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-G01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "製品イメージ"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G01", "index": 0, "label": "画像 1", "variant": "thumbnail2", "text": "OLA-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G02", "index": 1, "label": "画像 2", "variant": "thumbnail2", "text": "OLA-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G03", "index": 2, "label": "画像 3", "variant": "thumbnail3", "text": "OLA-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G04", "index": 3, "label": "画像 4", "variant": "thumbnail4", "text": "OLA-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "近日発売"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOla", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · あらゆる世代のパートナー"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "毎日の予定も、ちょっとしたお手伝いも。\nいつもそばにいる、あなたのパートナー。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "希望小売価格 NT$25,990"},
+          {"kind": "release", "tag": "span", "text": "OlaGo付き\n発売前・2027年発売予定"}
+        ]},
+        {"kind": "bundle", "tag": "div", "children": [
+          {"kind": "bundlePlus", "tag": "span", "decorative": true, "text": "+"},
+          {"kind": "bundleText", "tag": "span", "children": [
+            {"kind": "bundleTitle", "tag": "span", "text": "LumiqOlaGo付き"},
+            {"kind": "bundleNotes", "tag": "span", "text": "LumiqOlaには1台ずつ付属。\n外出先でも一緒です。"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "数量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "カートに入れる"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "毎日、あなたに\n「おかえり」を。"},
+    {"kind": "lead", "tag": "p", "text": "言葉を交わしたり、予定を確かめたり。\n毎日の小さなことから、あなたに寄り添います。"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "OLA-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOla"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "どの世代にも、\nぴったりの仲間がいます"},
+        {"kind": "storyText", "tag": "p", "text": "お子さまから大人、シニアまで。\n一人ひとりの暮らしに寄り添います。"}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01a", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B01a · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01b", "variant": "stage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B01b · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01c", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B01c · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B02", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B02 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "予定の管理も、日々のお手伝いも"},
+          {"kind": "featureDesc", "tag": "p", "text": "毎日のちょっとした用事も、ただ誰かにそばにいてほしいときも。"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "毎日のおしゃべり"},
+          {"kind": "cardDesc", "tag": "p", "text": "今日の出来事も、心に残ったことも、気軽に話せます。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B03", "variant": "featureImage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B03 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "気持ちに寄り添う"},
+          {"kind": "cardDesc", "tag": "p", "text": "気分が沈んだときは、やさしい声でそばに寄り添います。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B04", "variant": "featureImage6", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B04 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "リマインダーとカレンダー"},
+          {"kind": "cardDesc", "tag": "p", "text": "予定や用事、大切な約束をお知らせします。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B05", "variant": "featureImage7", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B05 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "dark", "tag": "div", "effect": "rv", "children": [
+      {"kind": "darkWrap", "tag": "div", "children": [
+        {"kind": "darkCopy", "tag": "div", "children": [
+          {"kind": "darkTitle", "tag": "h3", "text": "自分だけのキャラクターを作ろう"},
+          {"kind": "darkIntro", "tag": "p", "text": "LUMIQの仲間に加えて、写真をアップロードすれば、好きな人物をあなたのそばにいるキャラクターにできます。"}
+        ]},
+        {"kind": "darkMedia", "tag": "div", "media": "OLA-B06", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B06 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "privacy", "tag": "p", "text": "ご自身が権利を持つ写真、または使用許可を得た写真のみをお使いください。"}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "ジャーナル\nどこでも残せる日記"},
+          {"kind": "cardDesc", "tag": "p", "text": "アプリにその日の出来事を日記のように記録。帰宅すると、Olaはあなたの一日を知ったうえで話を聞いてくれます。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B07", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B07 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "チャット\n外出先でもお手伝い"},
+          {"kind": "cardDesc", "tag": "p", "text": "アプリからもいつでも質問やおしゃべりができます。会話の内容はOlaにも引き継がれます。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B08", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B08 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B09", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-B09 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "プライバシーを大切に"},
+          {"kind": "featureDesc", "tag": "p", "text": "物理式のカメラカバーと、状態がわかるランプを搭載。端末はご自身のアカウントに紐づき、アクセス権限を自分で管理できます。"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "pairings", "tag": "section", "children": [
+    {"kind": "paired", "tag": "div", "children": [
+      {"kind": "pairIntro", "tag": "div", "children": [
+        {"kind": "pairTitle", "tag": "h2", "text": "LumiqOlaとLumiqTabletで\nもっと楽しく"}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "OLA-X01", "variant": "pairImage5", "effect": "rz", "children": [
+            {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "OLA-X01 · 製品イメージ"}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "LumiqTabletと連携"},
+            {"kind": "pairBody", "tag": "p", "text": "LumiqOlaとLumiqTabletをペアリングすると、物語の登場人物がOlaに映し出され、一緒に遊んだり、おしゃべりしたりできます。"},
+            {"kind": "learn", "tag": "button", "to": "tablet", "text": "LumiqTabletを詳しく見る →"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "家でも、外でも"},
+        {"kind": "pairingTitle", "tag": "span", "text": "家で過ごすひとときを、\nお出かけ先にも。"},
+        {"kind": "pairingNotes", "tag": "span", "text": "LumiqOlaにはLumiqOlaGoが1台付属します。"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "OLA-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "OLA-S01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "一緒に使える製品"},
+        {"kind": "learn", "tag": "button", "to": "ola-go", "variant": "learn2", "text": "LumiqOlaGo"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "specTitle", "tag": "h2", "text": "製品仕様"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "ディスプレイ"},
+        {"kind": "definition", "tag": "span", "text": "7\" IPS, 720 × 1280"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "明るさ"},
+        {"kind": "definition", "tag": "span", "text": "800 nits"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "パネル"},
+        {"kind": "definition", "tag": "span", "text": "光学複合ディスプレイ"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "モード"},
+        {"kind": "definition", "tag": "span", "text": "大人・シニア・子ども"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "プライバシー"},
+        {"kind": "definition", "tag": "span", "text": "物理式カメラカバー"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "対応製品"},
+        {"kind": "definition", "tag": "span", "text": "OlaGo"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "設置場所"},
+        {"kind": "definition", "tag": "span", "text": "自宅やオフィスなど、お好きな場所"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "LUMIQ STUDIOアプリと連携"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "発売時期"},
+        {"kind": "definition", "tag": "span", "text": "2027年予定"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "LumiqOlaは医療機器ではありません。医療上の助言や緊急通報サービスは提供していません。"}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "faqTitle", "tag": "h2", "text": "よくあるご質問"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "どの世代にも寄り添い、日々の用事や予定の管理を手伝うパートナーです。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqOlaとは何ですか？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "会話や気持ちのサポート、予定や用事のリマインドができます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "普段はどんなことができますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "はい。写真をアップロードして作れます。Proプランでは3人まで作成できます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "キャラクターを自分で作れますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "物理式カメラカバーと状態表示ランプを備えています。個人の記憶機能は、同意をいただいたときだけ有効になります。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "プライバシーはどのように守られますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "いいえ。LumiqOlaは医療上の助言や緊急通報サービスを提供していません。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "医療機器ですか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "はい。LumiqOlaにはLumiqOlaGoが1台付属します。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "OlaGoは付属しますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "現在は発売前です。2027年発売予定です。希望小売価格はNT$25,990です。ページ下部からご登録いただくと、発売時にお知らせします。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "もう購入できますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "ほかにご質問がありますか？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "ほかのLUMIQ製品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "物語から始まる学び"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "お出かけの相棒"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家族の予定管理"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家族の生活リズムセンサー"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "おしゃべりの友だち"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "思い出の絵本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新製品の発売情報を\nいち早くお届け"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "メールアドレス"},
+        {"kind": "email", "tag": "input", "placeholder": "メールアドレス"},
+        {"kind": "join", "tag": "button", "text": "発売のお知らせを受け取る"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "発売情報のみをお送りします。\n配信はいつでも解除できます。"}
+    ]}
+  ]}
+]

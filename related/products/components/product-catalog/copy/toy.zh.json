@@ -1,0 +1,296 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqToy"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "TOY-G01", "variant": "mainImage6", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-G01】建議放：產品主視覺——LumiqToy 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現LUMI 絨毛玩偶。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqToy"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G01", "index": 0, "label": "Image 1", "variant": "thumbnail7", "text": "TOY-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "TOY-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "TOY-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "TOY-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqToy", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 聊天陪伴"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "LUMIQ Friends 家族的聊天娃娃"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "建議售價 NT$1,590"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "角色: LUMI"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "LUMI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch3"},
+              {"kind": "variantName", "tag": "span", "text": "LUMI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "NINI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch4"},
+              {"kind": "variantName", "tag": "span", "text": "NINI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "NANA", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch5"},
+              {"kind": "variantName", "tag": "span", "text": "NANA"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "KABI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch6"},
+              {"kind": "variantName", "tag": "span", "text": "KABI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 4, "label": "BRAVE", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch7"},
+              {"kind": "variantName", "tag": "span", "text": "BRAVE"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 5, "label": "BOBO", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch8"},
+              {"kind": "variantName", "tag": "span", "text": "BOBO"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "會聊天的毛絨朋友"},
+    {"kind": "lead", "tag": "p", "text": "LUMIQ Friends 化身娃娃\n可以跟你聊天"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "TOY-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqToy"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B01", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TOY-B01（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "六位朋友\n任你挑"},
+          {"kind": "featureDesc", "tag": "p", "text": "LumiqToy 是 LUMIQ Friends 的娃娃版\n六位朋友任你挑選\n長得各不相同\n每一位都能聊天\n陪著你"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B02", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B02】孩子抱著 LUMI 絨毛玩具說悄悄話，玩具耳朵亮起小燈，旁邊有對話泡泡。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "你說\n它回應"},
+          {"kind": "featureDesc", "tag": "p", "text": "隨時跟你的朋友聊天\nLumiqToy 會聽\n也會回應\n天天陪著你說說話"},
+          {"kind": "note", "tag": "p", "text": "提醒：LumiqToy 需要連網使用\n沒有網路時\n只有少數內建的互動話語"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "選擇互動模式"},
+          {"kind": "cardDesc", "tag": "p", "text": "在 LUMIQ STUDIO App 裡\n設定朋友的說話和互動方式"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B03", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B03】LUMIQ STUDIO App 的互動模式選單（故事、聊天、遊戲），旁邊擺著 NANA 絨毛玩具。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "選擇聲音"},
+          {"kind": "cardDesc", "tag": "p", "text": "在 LUMIQ STUDIO App 裡\n替朋友選一個喜歡的聲音"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B04", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B04】LUMIQ STUDIO App 的聲音選項（三張聲音卡片），旁邊擺著 BRAVE 絨毛玩具。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "陪你聊天的朋友"},
+        {"kind": "pairingTitle", "tag": "span", "text": "一個軟軟的朋友\n聊天、玩耍\n都陪在身邊"}
+      ]},
+      {"kind": "pairingAside", "tag": "div"}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "適用年齡"},
+        {"kind": "definition", "tag": "span", "text": "3 歲以上"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "角色"},
+        {"kind": "definition", "tag": "span", "text": "六位 LUMIQ Friends"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "互動"},
+        {"kind": "definition", "tag": "span", "text": "聊天、聆聽"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "LUMIQ STUDIO App：設定模式與聲音"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "連線"},
+        {"kind": "definition", "tag": "span", "text": "需連網\n離線時有少數內建話語"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "3 歲以上", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "適合幾歲使用？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "LUMIQ Friends 家族的娃娃\n可以跟它聊天", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqToy 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "六位 LUMIQ Friends\n長得各不相同\n每一位都能聊天", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "可以選哪些角色？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "需要\n沒有網路時\n只有少數內建的互動話語", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "需要連網嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "在手機的 LUMIQ STUDIO App 裡\n就能選擇互動模式和聲音", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "模式和聲音怎麼設定？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "購買並綁定帳號後\n贈送 60 分鐘對話\n用完就沒有了\n之後可以加購\n用 Q 幣兌換\n50 回對話 10 Q 幣", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "可以聊多久？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "還沒開賣\n預計 2027 年上市\n建議售價 NT$1,590\n到頁面最下方訂閱\n上市就通知你", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "現在買得到嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "從故事開始的學習"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "全齡陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭規劃"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭情境感測器"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "珍藏繪本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

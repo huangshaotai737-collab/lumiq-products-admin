@@ -1,0 +1,268 @@
+.workspace-content:has(.lqStudio) {
+  max-width: none;
+  padding: 22px 26px;
+}
+.lqStudio {
+  --line: #dce4ea;
+  --sub: #526980;
+  --ink: #142c43;
+  --accent: #096e65;
+  color: var(--ink);
+  font-size: 14px;
+}
+.lqStudio :is(button, input, select, textarea, .lqUpload) {
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  color: inherit;
+  padding: 8px 12px;
+  min-width: 0;
+  line-height: 1.45;
+}
+.lqStudio button,
+.lqUpload {
+  white-space: nowrap;
+  font-weight: 550;
+}
+.lqStudio button:disabled {
+  opacity: 0.42;
+}
+.lqStudio
+  :is(button:enabled:hover, button[aria-pressed="true"], .lqUpload:hover) {
+  background: #e7f5f2;
+  color: var(--accent);
+  border-color: #b3dad4;
+}
+.lqStudio .lqTeal {
+  color: white;
+  background: var(--accent);
+}
+.lqStudio .lqDark {
+  color: white;
+  background: var(--ink);
+}
+.lqStudio .lqPlain {
+  border: 0;
+  padding: 4px 0;
+  color: var(--accent);
+  font-size: 13px;
+}
+.lqStudio :is(input, textarea, select):focus,
+.lqUpload:focus-within {
+  outline: 2px solid #25998b;
+  outline-offset: 1px;
+}
+.lqStudio :is(textarea, fieldset select, input[type="search"]) {
+  display: block;
+  margin: 6px 0 16px;
+  width: 100%;
+  resize: vertical;
+}
+.lqStudio :is(p, small, .lqInfo) {
+  font-size: 13px;
+  color: var(--sub);
+  line-height: 1.6;
+}
+.lqStudio h1 {
+  font-size: 25px;
+  margin: 0 6px 0 0;
+}
+.lqStudio h3 {
+  padding: 8px 12px;
+  background: #f1f5f8;
+  border-radius: 7px;
+  font-size: 15px;
+  margin: 17px 0 12px;
+}
+.lqStudio a,
+.lqStudio b {
+  color: var(--accent);
+  font-weight: 600;
+}
+.lqState {
+  border-radius: 18px;
+  padding: 5px 11px;
+  background: #e2f2ef;
+  color: var(--accent);
+  font-size: 13px;
+}
+.lqLine,
+.lqTabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.lqFlex {
+  flex: 1;
+}
+.lqInfo {
+  margin: 9px 0 14px;
+  gap: 14px;
+}
+.lqInfo input {
+  padding: 5px 10px;
+}
+.lqWork {
+  display: grid;
+  grid-template-columns: clamp(394px, 32vw, 495px) minmax(0, 1fr);
+  gap: 18px;
+}
+.lqWork > section,
+.lqHistory {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  box-shadow: 0 3px 14px #18345405;
+  overflow: hidden;
+}
+.lqWork > section {
+  display: flex;
+  flex-direction: column;
+  height: max(625px, calc(100dvh - 216px));
+}
+.lqBar,
+.lqBottom {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.lqBottom {
+  border: 0;
+  border-top: 1px solid var(--line);
+  gap: 15px;
+  font-size: 13px;
+}
+.lqTabs {
+  padding: 12px 16px 0;
+}
+.lqTabs button {
+  flex: 1;
+  border-color: transparent;
+  background: #f4f6f9;
+}
+.lqScroll {
+  overflow: auto;
+  padding: 18px;
+  overscroll-behavior: contain;
+}
+.lqStudio fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.lqStudio label {
+  font-weight: 600;
+}
+.lqTiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 10px 0;
+}
+.lqTile {
+  border-radius: 11px;
+  border: 1px solid var(--line);
+  text-align: center;
+  padding: 10px 4px;
+  display: grid;
+  gap: 5px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.lqTile video {
+  width: 100%;
+  max-height: 270px;
+}
+.lqTile small {
+  font-size: 12px;
+}
+.lqShot,
+.lqEmpty {
+  background: #f6f7fa center/contain no-repeat;
+  border-radius: 7px;
+  height: 95px;
+}
+.lqEmpty {
+  line-height: 95px;
+}
+.lqStudio .lqUpload {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  color: var(--accent);
+  background: #edf6f5;
+  font-size: 13px;
+  padding: 8px 4px;
+}
+.lqUpload input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.lqCanvas {
+  position: relative;
+  overflow: hidden;
+  background: #e9eff4;
+  flex: 1;
+}
+.lqCanvas iframe {
+  border: none;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform-origin: top center;
+  max-width: none;
+  background: white;
+}
+.lqHistory {
+  margin-bottom: 14px;
+  max-height: 340px;
+  overflow: auto;
+}
+.lqHistory .lqLine {
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 1070px) {
+  .lqWork {
+    grid-template-columns: 1fr;
+  }
+  .workspace-content:has(.lqStudio) {
+    padding: 14px;
+  }
+  .lqWork > section {
+    height: 650px;
+  }
+}
+@media (max-width: 490px) {
+  .lqStudio .lqBar,
+  .lqScroll,
+  .lqTabs {
+    padding: 10px;
+  }
+  .lqStudio button {
+    padding: 7px 8px;
+  }
+  .lqStudio .lqUpload,
+  .lqTile small {
+    font-size: 11px;
+  }
+  .lqStudio h1 {
+    font-size: 21px;
+  }
+  .lqLine {
+    gap: 6px;
+  }
+}
+.lqAlt summary {
+  color: var(--accent);
+  cursor: pointer;
+  margin: 10px 0;
+}
+.lqStudio .lqInfo a {
+  white-space: nowrap;
+}

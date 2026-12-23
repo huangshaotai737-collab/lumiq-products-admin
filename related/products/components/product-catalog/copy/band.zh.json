@@ -1,0 +1,260 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqBand"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "BND-G01", "variant": "mainImage5", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-G01】建議放：產品主視覺——LumiqBand 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現睡眠與活動數據畫面。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqBand"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "BND-G01", "index": 0, "label": "Image 1", "variant": "thumbnail6", "text": "BND-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "BND-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "BND-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "BND-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "BND-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "BND-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "BND-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqBand", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 家庭情境感測器"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "活動與休息的訊號\n讓家庭作息更有依據"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "售價尚未公布"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "不是健康手環\n是家庭情境感測器"},
+    {"kind": "lead", "tag": "p", "text": "手機幫你一個人決定\nLumiqBand 幫全家一起決定"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "BND-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqBand"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "記錄睡眠、活動、休息和走動"},
+        {"kind": "storyText", "tag": "p", "text": "默默記錄每天的生活訊號"}
+      ]},
+      {"kind": "panorama", "tag": "div", "media": "BND-B01", "effect": "rz", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-B01】手腕上的 LumiqBand 特寫，旁邊四個小圖示：睡眠、活動、休息、走動。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "BND-B02", "variant": "illustration5", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-B02】LUMIQ STUDIO App 的家庭狀態卡：爸爸、媽媽、孩子三個頭像，各自帶著簡單的狀態圖示。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "看得懂的家庭狀態\n不只是圖表"},
+          {"kind": "featureDesc", "tag": "p", "text": "把數據變成全家都用得上的資訊"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "「爸爸今天很累」"},
+          {"kind": "cardDesc", "tag": "p", "text": "晚餐自動換成清爽一點的"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "BND-B03", "variant": "featureImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-B03】爸爸下班癱在沙發上，旁邊的 LumiqOrb 螢幕顯示晚餐換成清爽的湯麵。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "「孩子沒睡好」"},
+          {"kind": "cardDesc", "tag": "p", "text": "早上的行程跟著調整"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "BND-B04", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-B04】孩子揉著眼睛吃早餐，LumiqOrb 螢幕顯示今天的行程已調整得比較輕鬆。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "全家一起決定"},
+        {"kind": "pairingTitle", "tag": "span", "text": "每天的生活訊號\n讓全家規劃餐點和作息更貼近實際狀況"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "BND-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【BND-S01】建議放：LumiqOrb 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqOrb"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "搭配使用"},
+        {"kind": "learn", "tag": "button", "to": "nest", "variant": "learn2", "text": "LumiqOrb"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqBand"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "定位"},
+        {"kind": "definition", "tag": "span", "text": "家庭情境感測器"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "搭配產品"},
+        {"kind": "definition", "tag": "span", "text": "LumiqOrb"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "訊號"},
+        {"kind": "definition", "tag": "span", "text": "睡眠、活動、休息、走動"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "電池"},
+        {"kind": "definition", "tag": "span", "text": "300 mAh\n一般使用可撐 15 天以上"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "尺寸"},
+        {"kind": "definition", "tag": "span", "text": "43.5 × 27.6 × 11.7 mm"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "連線"},
+        {"kind": "definition", "tag": "span", "text": "Bluetooth 5.2 (BLE)"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "整合於 LUMIQ STUDIO App"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqBand"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "家庭情境感測器\n活動與休息的訊號\n讓家庭作息更有依據", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqBand 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "不會\n個人記憶都經過你同意才會啟用", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "個人記憶會一直開著嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "還沒開賣\n預計 2027 年上市\n到頁面最下方訂閱\n上市就通知你", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "現在買得到嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "從故事開始的學習"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "全齡陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭規劃"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "聊天陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "珍藏繪本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

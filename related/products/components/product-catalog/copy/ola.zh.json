@@ -1,0 +1,409 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOla"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "OLA-G01", "variant": "mainImage2", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-G01】建議放：產品主視覺——LumiqOla 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現LUMI 在透明罩內發光。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqOla"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G01", "index": 0, "label": "Image 1", "variant": "thumbnail2", "text": "OLA-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "OLA-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "OLA-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "OLA-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOla", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 全齡陪伴"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "一路陪著你：是助理、是管家\n也是陪你做任何事的夥伴"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "建議售價 NT$25,990"},
+          {"kind": "release", "tag": "span", "text": "含 OlaGo\n尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "bundle", "tag": "div", "children": [
+          {"kind": "bundlePlus", "tag": "span", "decorative": true, "text": "+"},
+          {"kind": "bundleText", "tag": "span", "children": [
+            {"kind": "bundleTitle", "tag": "span", "text": "附贈 LumiqOlaGo"},
+            {"kind": "bundleNotes", "tag": "span", "text": "每台 LumiqOla 都附一個\n讓陪伴跟著你出門"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "每天\n都有人跟你打招呼"},
+    {"kind": "lead", "tag": "p", "text": "每天都會跟你打招呼\n也一路陪著你的夥伴：是助理\n是管家\n也是陪你做任何事的夥伴"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "OLA-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOla"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "不論幾歲\n都有屬於你的夥伴"},
+        {"kind": "storyText", "tag": "p", "text": "不管是孩子、大人還是長輩\n都貼近你的生活方式"}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01a", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01a】建議放（孩子）：孩子在客廳和 LumiqOla 上的 LUMI 聊今天在學校發生的事。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01b", "variant": "stage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01b】建議放（大人）：大人下班回到家，LumiqOla 上的 NINI 提醒今天還沒完成的待辦。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01c", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01c】建議放（長輩）：長輩坐在沙發泡茶，LumiqOla 上的 BOBO 陪著聊天。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B02", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B02】LumiqOla 放在廚房流理台，NANA 在螢幕上列出今天的待辦清單與購物清單，旁邊有人邊煮飯邊對它說話。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "助理、管家\n也是陪你做任何事的夥伴"},
+          {"kind": "featureDesc", "tag": "p", "text": "從日常大小事\n到單純陪你待著"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "日常對話"},
+          {"kind": "cardDesc", "tag": "p", "text": "聊聊今天\n或任何放在心上的事"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B03", "variant": "featureImage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B03】沙發旁茶几上的 LumiqOla，LUMI 正在回應，周圍帶出對話泡泡，使用者拿著茶杯輕鬆聊天。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "情緒安撫"},
+          {"kind": "cardDesc", "tag": "p", "text": "心情低落時\n有人輕聲陪著你"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B04", "variant": "featureImage6", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B04】夜晚的臥室，LumiqOla 發出柔和的暖光，LUMI 用溫柔的表情看著使用者，床邊有一杯熱茶。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "提醒與行事曆"},
+          {"kind": "cardDesc", "tag": "p", "text": "行程、待辦和約定\n隨時提醒你"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B05", "variant": "featureImage7", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B05】LumiqOla 螢幕顯示今日行程表，NINI 跳出提醒：「十分鐘後出門」。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "dark", "tag": "div", "effect": "rv", "children": [
+      {"kind": "darkWrap", "tag": "div", "children": [
+        {"kind": "darkCopy", "tag": "div", "children": [
+          {"kind": "darkTitle", "tag": "h3", "text": "創造你專屬的角色"},
+          {"kind": "darkIntro", "tag": "p", "text": "除了 Lumiq 角色\n拍張照上傳\n就能把你喜歡的人物角色\n變成永遠陪在你身邊的夥伴"}
+        ]},
+        {"kind": "darkMedia", "tag": "div", "media": "OLA-B06", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B06】手機拍下孩子畫的角色塗鴉，下一格是同一個角色在 LumiqOla 上動起來，成為專屬新角色（深色背景）。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "privacy", "tag": "p", "text": "請只上傳你擁有\n或已取得使用同意的照片"}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Journal\n走到哪記到哪"},
+          {"kind": "cardDesc", "tag": "p", "text": "在 App 上記下你的一天\n就像寫自己的日記\n回到家\nOla 更了解你今天過得怎麼樣\n記住你的日常\n成為更懂你的陪伴"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B07", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B07】LUMIQ STUDIO App 的 Journal 畫面：手機上寫下今天的心情與照片，旁邊是 KABI 的小插圖。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Chat\n隨身的助理"},
+          {"kind": "cardDesc", "tag": "p", "text": "App 上也能隨時對話\n聊天、問問題都可以\n這些對話同樣會記在 Ola 身上"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B08", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B08】LUMIQ STUDIO App 的聊天畫面：通勤中的人用手機和 LUMI 對話，手機特寫。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B09", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B09】LumiqOla 鏡頭快門關上的特寫，旁邊亮著狀態指示燈，呈現「看得到、關得掉」的隱私設計。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "隱私優先"},
+          {"kind": "featureDesc", "tag": "p", "text": "除了實體鏡頭遮蓋和清楚的狀態燈號\n這台設備綁定你的帳號\n所有權限都由你自己掌控"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "pairings", "tag": "section", "children": [
+    {"kind": "paired", "tag": "div", "children": [
+      {"kind": "pairIntro", "tag": "div", "children": [
+        {"kind": "pairTitle", "tag": "h2", "text": "LumiqOla：跟 LumiqTablet 搭配\n更好玩"}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "OLA-X01", "variant": "pairImage5", "effect": "rz", "children": [
+            {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "OLA-X01（圖片已內嵌）"}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "搭配 LumiqTablet"},
+            {"kind": "pairBody", "tag": "p", "text": "LumiqOla 和 LumiqTablet 配對之後\n平板故事裡的角色會投影到 Ola 上\n一起聊天、互動"},
+            {"kind": "learn", "tag": "button", "to": "tablet", "text": "認識 LumiqTablet →"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "從家裡到任何地方"},
+        {"kind": "pairingTitle", "tag": "span", "text": "把家中的陪伴\n延伸到出門在外的每一刻"},
+        {"kind": "pairingNotes", "tag": "span", "text": "每台 LumiqOla 都隨附一個 LumiqOlaGo"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "OLA-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-S01】建議放：LumiqOlaGo 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqOlaGo"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "搭配使用"},
+        {"kind": "learn", "tag": "button", "to": "ola-go", "variant": "learn2", "text": "LumiqOlaGo"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "螢幕"},
+        {"kind": "definition", "tag": "span", "text": "7\" IPS, 720 × 1280"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "亮度"},
+        {"kind": "definition", "tag": "span", "text": "800 nits"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "面板"},
+        {"kind": "definition", "tag": "span", "text": "光學複合顯示"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "模式"},
+        {"kind": "definition", "tag": "span", "text": "成人、長輩、兒童"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "隱私"},
+        {"kind": "definition", "tag": "span", "text": "實體鏡頭遮蓋"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "搭配產品"},
+        {"kind": "definition", "tag": "span", "text": "OlaGo"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "擺放位置"},
+        {"kind": "definition", "tag": "span", "text": "家裡或公司\n想放哪都可以"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "整合於 LUMIQ STUDIO App"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "LumiqOla 不是醫療器材\n不提供醫療建議\n也不是緊急救援服務"}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "陪著每個年齡的夥伴\n是助理\n是管家\n也是陪你做任何事的夥伴", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqOla 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "陪你聊天、安撫情緒、提醒待辦事項和行事曆", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "日常可以做什麼？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "可以\n拍張照上傳就能創造專屬角色\nPro 方案可建立 3 個自訂角色", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "可以自己創造角色嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "有實體鏡頭遮蓋和清楚的狀態燈號\n個人記憶都經過你同意才會啟用", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "隱私怎麼保護？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "不是\nLumiqOla 不提供醫療建議\n也不是緊急救援服務", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "它是醫療器材嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "有\n每台 LumiqOla 都附一個 LumiqOlaGo", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "有附 OlaGo 嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "還沒開賣\n預計 2027 年上市\n建議售價 NT$25,990\n到頁面最下方訂閱\n上市就通知你", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "現在買得到嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "從故事開始的學習"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭規劃"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭情境感測器"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "聊天陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "珍藏繪本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

@@ -1,0 +1,328 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOrb"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ORB-G01", "variant": "mainImage4", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-G01】建議放：產品主視覺——LumiqOrb 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現全家行事曆畫面。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqOrb"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G01", "index": 0, "label": "Image 1", "variant": "thumbnail5", "text": "ORB-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "ORB-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "ORB-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "ORB-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "COMING SOON"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOrb", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · Family planning"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "A family hub that brings everyone together."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "MSRP $289"},
+          {"kind": "release", "tag": "span", "text": "15.6\" display\nNot on sale yet. Expected to launch in 2027."}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "Color: White"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "White", "children": [
+              {"kind": "swatch", "tag": "span"},
+              {"kind": "variantName", "tag": "span", "text": "White"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "Natural Wood", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "Natural Wood"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "Dark Walnut", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "Dark Walnut"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "Midnight Black", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "Midnight Black"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "Your family’s hub, bringing everyone together."},
+    {"kind": "lead", "tag": "p", "text": "Like an orbit, everyone’s day circles back to one shared place."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "ORB-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOrb"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B01", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B01】LumiqOrb 擺在客廳餐桌上，螢幕顯示全家行事曆，旁邊有 Google 與 Outlook 同步的圖示。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Family Calendar"},
+          {"kind": "featureDesc", "tag": "p", "text": "One calendar for the whole family, working with Google and Outlook calendars. Everyone can see what is coming up."}
+        ]}
+      ]}
+    ]},
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "AI Scan and Recipe"},
+        {"kind": "storyText", "tag": "p", "text": "Scan what is in your fridge, let AI help you decide, then cook. Tonight’s ideas come from what you already have at home."}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02a", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02a】建議放（Scan）：打開冰箱，LumiqOrb 掃描番茄、雞蛋、青椒等食材。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "Scan  →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02b", "variant": "stage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02b】建議放（Decide）：LumiqOrb 螢幕上跳出 AI 推薦的食譜卡：番茄炒蛋。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "Decide  →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02c", "variant": "stage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02c】建議放（Cook）：全家一起在廚房煮番茄炒蛋，LumiqOrb 立在流理台顯示步驟。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "Cook"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B03", "variant": "illustration5", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B03】孩子完成「倒垃圾」，LumiqOrb 螢幕出現星星獎勵，BOBO 在旁邊拍手。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Chores and Rewards"},
+          {"kind": "featureDesc", "tag": "p", "text": "Share the chores across the family, and cheer each other on with rewards."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B04", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B04】LumiqOrb 放在客廳櫃子上輪播全家福與孩子的畫作，一張遠方家人傳來的新照片剛跳出來。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Family Photo Frame"},
+          {"kind": "featureDesc", "tag": "p", "text": "Your favorite photos, always in view. Family members who are away from home can send photos back to say hello, and they appear right on your screen."}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "FAMILY DECISIONS"},
+        {"kind": "pairingTitle", "tag": "span", "text": "Everyday signals add context to meals and routines the family plans together."}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "ORB-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-S01】建議放：LumiqBand 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqBand"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "Works with"},
+        {"kind": "learn", "tag": "button", "to": "band", "variant": "learn2", "text": "LumiqBand"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Display"},
+        {"kind": "definition", "tag": "span", "text": "15.6\", 1920 × 1080"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Dimensions"},
+        {"kind": "definition", "tag": "span", "text": "395.2 × 244.7 × 23.4 mm"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Weight"},
+        {"kind": "definition", "tag": "span", "text": "1,268 g"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Colors"},
+        {"kind": "definition", "tag": "span", "text": "White, Natural Wood, Dark Walnut, Midnight Black"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Calendar"},
+        {"kind": "definition", "tag": "span", "text": "Google, Outlook"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Companion"},
+        {"kind": "definition", "tag": "span", "text": "LumiqBand"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Camera"},
+        {"kind": "definition", "tag": "span", "text": "No built-in camera"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Placement"},
+        {"kind": "definition", "tag": "span", "text": "Kitchen counter or living room"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "Works with the LUMIQ STUDIO app"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "A family hub: one shared 15.6\" screen that brings the calendar, meals, chores and photos together.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is LumiqOrb?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "Fridge, then AI, then a family meal. It helps you decide what to cook from what you have.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How does AI meal planning work?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "No. LumiqOrb has no built-in camera.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Does it have a camera?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "The Free plan includes 5 of each. The One plan is unlimited.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How many AI Scans and Recipes do I get?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "It is available on the One plan.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is AI Picture to Motion?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "Not yet. MSRP $289. Expected to launch in 2027. Subscribe at the bottom of the page for launch updates.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I buy it now?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "Story-first learning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "A companion for every age"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "Companion on the move"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "A friend to talk with"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "Keepsake books"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

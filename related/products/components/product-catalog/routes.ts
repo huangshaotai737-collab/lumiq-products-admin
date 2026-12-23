@@ -1,0 +1,16 @@
+export const routes = {
+  "": "overview",
+  friends: "friends",
+  tablet: "tablet",
+  ola: "ola",
+  "ola-go": "ola-go",
+  nest: "nest",
+  orb: "nest",
+  print: "print",
+  toy: "toy",
+  band: "band",
+  "friends/pouch": "pouch",
+  "friends/playing-cards": "playing-cards",
+  "friends/collector-cards": "collector-cards",
+  "friends/emotion-cards": "emotion-cards",
+};

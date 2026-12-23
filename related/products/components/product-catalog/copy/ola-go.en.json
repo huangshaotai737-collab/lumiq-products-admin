@@ -1,0 +1,380 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOlaGo"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "OGO-G01", "variant": "mainImage3", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-G01】建議放：產品主視覺——LumiqOlaGo 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現KABI 與時間、天氣、步數。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqOlaGo"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "OGO-G01", "index": 0, "label": "Image 1", "variant": "thumbnail4", "text": "OGO-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "OGO-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "OGO-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "OGO-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "OGO-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "OGO-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "OGO-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "COMING SOON"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOlaGo", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · Companion on the move"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "The Ola experience extends beyond the home."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "MSRP $139"},
+          {"kind": "release", "tag": "span", "text": "Included with every LumiqOla\nNot on sale yet. Expected to launch in 2027."}
+        ]},
+        {"kind": "bundle", "tag": "div", "children": [
+          {"kind": "bundlePlus", "tag": "span", "decorative": true, "text": "✓"},
+          {"kind": "bundleText", "tag": "span", "children": [
+            {"kind": "bundleTitle", "tag": "span", "text": "Included with every LumiqOla"},
+            {"kind": "bundleNotes", "tag": "span", "text": "If you lose it, it is sold separately."}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "Take your favorite character with you. Stay connected."},
+    {"kind": "lead", "tag": "p", "text": "Ola is the heart. OlaGo is the extension. Companionship goes with you everywhere."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "OGO-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOlaGo"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "At any age, take it everywhere"},
+        {"kind": "storyText", "tag": "p", "text": "Lift the round display off Ola and take it along. Children, adults and older adults can all keep their favorite character close, wherever the day goes."}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OGO-B01a", "variant": "stage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B01a】建議放（Child）：孩子背著書包，LumiqOlaGo 掛在書包上，螢幕上是 LUMI。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OGO-B01b", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B01b】建議放（Adult）：大人通勤時 LumiqOlaGo 夾在包包上，螢幕上 NANA 顯示今天的行程。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OGO-B01c", "variant": "stage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B01c】建議放（Older adult）：長輩在公園散步，LumiqOlaGo 掛在腰間，BOBO 陪著聊天。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OGO-B02", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B02】LumiqOlaGo 螢幕特寫：KABI 在中間，周圍顯示時間、天氣、步數與提醒圖示。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Your day at a glance"},
+          {"kind": "featureDesc", "tag": "p", "text": "Character, time, weather, step count and reminders."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OGO-B03", "variant": "illustration2", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B03】街頭戶外，一個人拿著 LumiqOlaGo 和 BRAVE 對話，螢幕上有對話泡泡。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Chat with your favorite character, anywhere"},
+          {"kind": "featureDesc", "tag": "p", "text": "Even when you are out and about, you can still chat with your favorite character and keep each other company."},
+          {"kind": "note", "tag": "p", "text": "Note: Without a Wi-Fi connection, you will still get basic interactive phrases and comforting words."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OGO-B04", "variant": "illustration5", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B04】手指按下 LumiqOlaGo 的錄音鍵，螢幕顯示聲波，KABI 正認真聆聽。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "One-tap voice recording"},
+          {"kind": "featureDesc", "tag": "p", "text": "Press once to record, and keep what you want to say for later."}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Tap to make friends"},
+          {"kind": "cardDesc", "tag": "p", "text": "Tap the backs of two OlaGo together, and your characters become friends. Who will you meet today?"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OGO-B05", "variant": "featureImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B05】兩個孩子把兩個 LumiqOlaGo 背對背輕碰，兩邊螢幕上的 LUMI 和 NINI 互相揮手。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Feed your character"},
+          {"kind": "cardDesc", "tag": "p", "text": "Look after your character like a digital pet. Feed it and clean up after it, and enjoy playing together every day."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OGO-B06", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B06】LumiqOlaGo 螢幕上 BOBO 正在吃東西，旁邊有飽足度的愛心條，像養數位寵物。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Loud SOS alarm"},
+          {"kind": "cardDesc", "tag": "p", "text": "In a dangerous moment, sound a loud alarm to draw attention."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OGO-B07", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B07】LumiqOlaGo 螢幕顯示紅色 SOS 圖示並發出警報，BRAVE 表情緊張，周圍的人轉頭望過來。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "footnote", "tag": "p", "text": "Not an emergency service."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OGO-B08", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-B08】LumiqOlaGo 回到 LumiqOla 上卡好，充電指示燈亮起，兩個裝置之間有同步的光點動畫。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Charges and syncs automatically"},
+          {"kind": "featureDesc", "tag": "p", "text": "Just dock it back on Ola when you get home. It charges and syncs automatically, so there is nothing to think about."}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "DAILY SUPPORT"},
+        {"kind": "pairingTitle", "tag": "span", "text": "Reminders and a familiar character continue from home to the day outside."}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "OGO-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OGO-S01】建議放：LumiqOla 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqOla"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "Works with"},
+        {"kind": "learn", "tag": "button", "to": "ola", "variant": "learn2", "text": "LumiqOla"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOlaGo"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Display"},
+        {"kind": "definition", "tag": "span", "text": "Detachable round screen"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Interaction"},
+        {"kind": "definition", "tag": "span", "text": "One-tap voice recording; interaction with friends and characters"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Information"},
+        {"kind": "definition", "tag": "span", "text": "Character, time, weather, step count and reminders"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Safety"},
+        {"kind": "definition", "tag": "span", "text": "Loud SOS alarm"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Charging"},
+        {"kind": "definition", "tag": "span", "text": "Magnetic dock on Ola"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Sync"},
+        {"kind": "definition", "tag": "span", "text": "Auto-sync when docked"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Companion"},
+        {"kind": "definition", "tag": "span", "text": "Ola"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "Works with the LUMIQ STUDIO app"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "The SOS alarm is not an emergency service."}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOlaGo"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "A companion that takes the Ola experience from home to wherever you go.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is LumiqOlaGo?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "No. Every LumiqOla includes one. If you lose it, it is sold separately at an MSRP of $139.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Do I need to buy it separately?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "You can record voice notes on the go.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What are Voice Notes?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "Yes. You can chat with your favorite character on the go. Without Wi-Fi, you will still get basic interactive phrases and comforting words.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I chat when I am out?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "Tap the backs of two OlaGo together.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How do I make friends?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "Like a digital pet: feed it and clean up after it.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How do I feed my character?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "If you feel unsafe, it sounds a loud alarm. It is not an emergency service.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What does the Loud SOS alarm do?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 7, "answer": "Not yet. MSRP $139. Expected to launch in 2027. Subscribe at the bottom of the page for launch updates.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I buy it now?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "Story-first learning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "A companion for every age"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family planning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "A friend to talk with"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "Keepsake books"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

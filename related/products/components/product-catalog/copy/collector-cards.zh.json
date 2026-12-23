@@ -1,0 +1,96 @@
+[
+  {"kind": "accessoryHero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "variant": "crumbs2", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "accessories", "tag": "button", "to": "friends", "text": "LUMIQ Friends 配件"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LUMIQ 收藏卡"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ACC-03-G01", "variant": "mainImage10", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ACC-03-G01】建議放：產品主視覺——LUMIQ 收藏卡。多張收藏卡疊放：正面是 LUMI 與 BOBO 角色卡、背面是圖樣，旁邊用手掌對照 63 × 88 mm 的尺寸。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位 · LUMIQ 收藏卡"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G01", "index": 0, "label": "Image 1", "variant": "thumbnail11", "text": "ACC-03-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G02", "index": 1, "label": "Image 2", "variant": "thumbnail12", "text": "ACC-03-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G03", "index": 2, "label": "Image 3", "variant": "thumbnail9", "text": "ACC-03-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-03-G04", "index": 3, "label": "Image 4", "variant": "thumbnail10", "text": "ACC-03-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "variant": "name2", "text": "LUMIQ 收藏卡", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · "}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "收集六位 LUMIQ Friends 的 228 張卡片，正反面都有設計。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "價格：TBC"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣。 預計 2027 年上市"}
+        ]},
+        {"kind": "facts", "tag": "div", "children": [
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "張數"},
+            {"kind": "value", "tag": "span", "text": "228"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "卡片尺寸"},
+            {"kind": "value", "tag": "span", "text": "63 × 88 mm"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "搭配"},
+            {"kind": "value", "tag": "span", "text": "LUMIQ Friends"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "accessoryFeatures", "tag": "section", "children": [
+    {"kind": "accessoryRow", "tag": "div", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-03-C01", "variant": "accessoryImage3", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-03-C01】圖片佔位 · LUMIQ 收藏卡 1：228 張收藏卡排成一面牆，正反兩面都有設計。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "228 張，收集看看"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "六位 LUMIQ Friends 的卡片，正反面都有設計。"}
+      ]}
+    ]},
+    {"kind": "accessoryRow", "tag": "div", "variant": "accessoryRow2", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-03-C02", "variant": "accessoryImage4", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-03-C02】圖片佔位 · LUMIQ 收藏卡 2：兩個孩子交換收藏卡，手上拿著 BRAVE 與 BOBO 的卡。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "收集，也分享"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "把整套收齊，和朋友一起看，聊聊每個角色的故事。"}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

@@ -1,0 +1,409 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOla"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "OLA-G01", "variant": "mainImage2", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-G01】建議放：產品主視覺——LumiqOla 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現LUMI 在透明罩內發光。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqOla"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G01", "index": 0, "label": "Image 1", "variant": "thumbnail2", "text": "OLA-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "OLA-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "OLA-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "OLA-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "OLA-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "COMING SOON"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOla", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · A companion for every age"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "Companionship that stays with you: an assistant, a household helper, and a partner for anything."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "MSRP $799"},
+          {"kind": "release", "tag": "span", "text": "OlaGo included\nNot on sale yet. Expected to launch in 2027."}
+        ]},
+        {"kind": "bundle", "tag": "div", "children": [
+          {"kind": "bundlePlus", "tag": "span", "decorative": true, "text": "+"},
+          {"kind": "bundleText", "tag": "span", "children": [
+            {"kind": "bundleTitle", "tag": "span", "text": "Includes LumiqOlaGo"},
+            {"kind": "bundleNotes", "tag": "span", "text": "Every LumiqOla comes with one, so your companion goes with you."}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "Hello, every day."},
+    {"kind": "lead", "tag": "p", "text": "A companion that greets you every day and stays with you through it: an assistant, a household helper, and a partner for anything."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "OLA-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOla"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "Your own companion, at any age"},
+        {"kind": "storyText", "tag": "p", "text": "Whether you are a child, an adult or an older adult, it fits the way you live."}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01a", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01a】建議放（Child）：孩子在客廳和 LumiqOla 上的 LUMI 聊今天在學校發生的事。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01b", "variant": "stage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01b】建議放（Adult）：大人下班回到家，LumiqOla 上的 NINI 提醒今天還沒完成的待辦。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "OLA-B01c", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B01c】建議放（Older adult）：長輩坐在沙發泡茶，LumiqOla 上的 BOBO 陪著聊天。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B02", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B02】LumiqOla 放在廚房流理台，NANA 在螢幕上列出今天的待辦清單與購物清單，旁邊有人邊煮飯邊對它說話。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "An assistant, a household helper, a partner for anything"},
+          {"kind": "featureDesc", "tag": "p", "text": "From small daily tasks to simply keeping you company."}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Everyday conversation"},
+          {"kind": "cardDesc", "tag": "p", "text": "Talk about your day, or anything on your mind."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B03", "variant": "featureImage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B03】沙發旁茶几上的 LumiqOla，LUMI 正在回應，周圍帶出對話泡泡，使用者拿著茶杯輕鬆聊天。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Emotional support"},
+          {"kind": "cardDesc", "tag": "p", "text": "A gentle presence when things feel heavy."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B04", "variant": "featureImage6", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B04】夜晚的臥室，LumiqOla 發出柔和的暖光，LUMI 用溫柔的表情看著使用者，床邊有一杯熱茶。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Reminders and calendar"},
+          {"kind": "cardDesc", "tag": "p", "text": "Plans, routines and appointments, kept close."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B05", "variant": "featureImage7", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B05】LumiqOla 螢幕顯示今日行程表，NINI 跳出提醒：「十分鐘後出門」。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "dark", "tag": "div", "effect": "rv", "children": [
+      {"kind": "darkWrap", "tag": "div", "children": [
+        {"kind": "darkCopy", "tag": "div", "children": [
+          {"kind": "darkTitle", "tag": "h3", "text": "Create your own character"},
+          {"kind": "darkIntro", "tag": "p", "text": "Beyond the Lumiq characters, snap a photo of a character you love and upload it. Turn the one you love into a companion that stays with you, always."}
+        ]},
+        {"kind": "darkMedia", "tag": "div", "media": "OLA-B06", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B06】手機拍下孩子畫的角色塗鴉，下一格是同一個角色在 LumiqOla 上動起來，成為專屬新角色（深色背景）。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "privacy", "tag": "p", "text": "Please upload only photos you own or have permission to use."}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Journal, wherever you go"},
+          {"kind": "cardDesc", "tag": "p", "text": "Jot down your day in the app wherever you are, like a diary of your own. When you get home, Ola knows your day better and remembers your routine, becoming a companion who understands you more."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B07", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B07】LUMIQ STUDIO App 的 Journal 畫面：手機上寫下今天的心情與照片，旁邊是 KABI 的小插圖。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Chat, like an assistant by your side"},
+          {"kind": "cardDesc", "tag": "p", "text": "The app lets you chat anytime: talk about your day or ask questions. These conversations are remembered by your Ola too."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "OLA-B08", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B08】LUMIQ STUDIO App 的聊天畫面：通勤中的人用手機和 LUMI 對話，手機特寫。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "OLA-B09", "variant": "illustration4", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-B09】LumiqOla 鏡頭快門關上的特寫，旁邊亮著狀態指示燈，呈現「看得到、關得掉」的隱私設計。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Privacy first"},
+          {"kind": "featureDesc", "tag": "p", "text": "Beyond the physical camera shutter and clear status indicators, your Ola is tied to your account, and every permission is yours to control."}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "pairings", "tag": "section", "children": [
+    {"kind": "paired", "tag": "div", "children": [
+      {"kind": "pairIntro", "tag": "div", "children": [
+        {"kind": "pairTitle", "tag": "h2", "text": "LumiqOla: Better together with LumiqTablet"}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "OLA-X01", "variant": "pairImage5", "effect": "rz", "children": [
+            {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "OLA-X01（圖片已內嵌）"}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "Pair with LumiqTablet"},
+            {"kind": "pairBody", "tag": "p", "text": "Pair LumiqOla with LumiqTablet, and the characters from your child’s stories are projected onto Ola. They talk and play with you."},
+            {"kind": "learn", "tag": "button", "to": "tablet", "text": "Meet LumiqTablet →"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "FROM HOME TO ANYWHERE"},
+        {"kind": "pairingTitle", "tag": "span", "text": "Take the companionship you have at home with you, wherever you go."},
+        {"kind": "pairingNotes", "tag": "span", "text": "Every LumiqOla comes with one LumiqOlaGo"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "OLA-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【OLA-S01】建議放：LumiqOlaGo 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqOlaGo"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "Works with"},
+        {"kind": "learn", "tag": "button", "to": "ola-go", "variant": "learn2", "text": "LumiqOlaGo"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Display"},
+        {"kind": "definition", "tag": "span", "text": "7\" IPS, 720 × 1280"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Brightness"},
+        {"kind": "definition", "tag": "span", "text": "800 nits"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Panel"},
+        {"kind": "definition", "tag": "span", "text": "Optical composite display"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Modes"},
+        {"kind": "definition", "tag": "span", "text": "Adult, Senior, Child"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Privacy"},
+        {"kind": "definition", "tag": "span", "text": "Physical camera shutter"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Companion"},
+        {"kind": "definition", "tag": "span", "text": "OlaGo"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Placement"},
+        {"kind": "definition", "tag": "span", "text": "Anywhere you like, at home or at work"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "Works with the LUMIQ STUDIO app"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "LumiqOla is not a medical device and does not provide medical advice or emergency services."}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOla"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "A companion for every age. An assistant, a household helper and a partner for anything.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is LumiqOla?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "Everyday conversation, emotional support, reminders and your calendar.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What can it do day to day?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "Yes. Snap a photo and upload it. The One plan includes 3 custom characters.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I create my own character?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "A physical camera shutter and clear status lights. Personal memory is consent-based.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How is my privacy protected?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "No. LumiqOla does not give medical advice and is not an emergency service.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Is it a medical device?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "Yes. Every LumiqOla includes one LumiqOlaGo.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Does it come with OlaGo?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "Not yet. MSRP $799. Expected to launch in 2027. Subscribe at the bottom of the page for launch updates.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I buy it now?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "Story-first learning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "Companion on the move"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family planning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "A friend to talk with"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "Keepsake books"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

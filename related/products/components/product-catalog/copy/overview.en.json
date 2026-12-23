@@ -1,0 +1,266 @@
+[
+  {"kind": "intro", "tag": "section", "children": [
+    {"kind": "banner", "tag": "div", "effect": "rv", "children": [
+      {"kind": "eyebrow", "tag": "p", "text": "PRODUCTS"},
+      {"kind": "heading", "tag": "h1", "text": "Meet the family", "children": [
+        {"kind": "seo", "tag": "span", "effect": "sr", "text": " · LUMIQ STUDIO PRODUCTS"}
+      ]},
+      {"kind": "subtitle", "tag": "p", "text": "Seven products. One account. One app."}
+    ]}
+  ]},
+  {"kind": "list", "tag": "section", "children": [
+    {"kind": "filters", "tag": "div", "children": [
+      {"kind": "filter", "tag": "button", "index": 0, "text": "All"},
+      {"kind": "filter", "tag": "button", "index": 1, "text": "For children"},
+      {"kind": "filter", "tag": "button", "index": 2, "text": "For everyone"},
+      {"kind": "filter", "tag": "button", "index": 3, "text": "LUMIQ Friends Accessories"}
+    ]},
+    {"kind": "row", "tag": "div", "index": 0, "product": "tablet", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-01", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-01】建議放：孩子窩在沙發用橘色 LumiqTablet 讀《小紅帽》，爸媽在旁邊陪讀。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqTablet"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR CHILDREN AND PARENTS"},
+        {"kind": "product", "tag": "h2", "text": "LumiqTablet"},
+        {"kind": "description", "tag": "p", "text": "Story-first learning with child-led choices and parent controls."},
+        {"kind": "cardPrice", "tag": "p", "text": "MSRP $599 · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "tablet", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 1, "product": "ola", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-02", "variant": "poster2", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-02】建議放：LumiqOla 放在客廳邊桌，LUMI 在透明罩內發光，長輩坐在旁邊和它聊天。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOla"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR EVERY AGE"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOla"},
+        {"kind": "description", "tag": "p", "text": "Companionship that stays with you: an assistant, a household helper, and a partner for anything."},
+        {"kind": "cardPrice", "tag": "p", "text": "MSRP $799 · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 2, "product": "ola-go", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-03", "variant": "poster3", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-03】建議放：LumiqOlaGo 掛在孩子的書包上，圓形螢幕上是 KABI。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOlaGo"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR EVERYONE, ON THE MOVE"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOlaGo"},
+        {"kind": "description", "tag": "p", "text": "The Ola experience extends beyond the home."},
+        {"kind": "cardPrice", "tag": "p", "text": "MSRP $139 · Included with LumiqOla · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola-go", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 3, "product": "nest", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-04", "variant": "poster4", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-04】建議放：廚房流理台上的 LumiqOrb 顯示全家行事曆，一家人準備晚餐。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOrb"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR SHARED ROUTINES"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOrb"},
+        {"kind": "description", "tag": "p", "text": "A family hub that brings everyone together."},
+        {"kind": "cardPrice", "tag": "p", "text": "MSRP $289 · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "nest", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 4, "product": "band", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-05", "variant": "poster5", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-05】建議放：手腕戴著 LumiqBand 的大人，旁邊手機 App 顯示家庭狀態。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqBand"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR FAMILY CONTEXT"},
+        {"kind": "product", "tag": "h2", "text": "LumiqBand"},
+        {"kind": "description", "tag": "p", "text": "Activity and rest signals add context to family routines."},
+        {"kind": "cardPrice", "tag": "p", "text": "Price to be announced · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "band", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 5, "product": "toy", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-06", "variant": "poster6", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-06】建議放：孩子抱著 LUMI 絨毛玩具 LumiqToy 說悄悄話。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqToy"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR CHILDREN"},
+        {"kind": "product", "tag": "h2", "text": "LumiqToy"},
+        {"kind": "description", "tag": "p", "text": "A talking plush from the LUMIQ Friends family."},
+        {"kind": "cardPrice", "tag": "p", "text": "MSRP $39 · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "toy", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 6, "product": "print", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-07", "variant": "poster7", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-07】建議放：一本 ImagiMe 精裝書《小紅帽》（孩子是主角）擺在書架上。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqPrint"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "FOR STORIES WORTH KEEPING"},
+        {"kind": "product", "tag": "h2", "text": "LumiqPrint"},
+        {"kind": "description", "tag": "p", "text": "A personalized story becomes a physical keepsake."},
+        {"kind": "cardPrice", "tag": "p", "text": "US$59 · Expected 2027"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "print", "text": "View details"}
+        ]}
+      ]}
+    ]},
+    {"kind": "accessoriesGrid", "tag": "div", "children": [
+      {"kind": "accessoryCard", "tag": "button", "index": 0, "to": "friends/pouch", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-01-CARD", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-01-CARD · 圖片佔位 · OlaGo Plush Pouch"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "OlaGo Plush Pouch"},
+          {"kind": "accessoryByline", "tag": "span", "text": "Takes OlaGo along"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "Price: TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "Expected to launch in 2027"},
+          {"kind": "accessoryCta", "tag": "span", "text": "View details"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 1, "to": "friends/playing-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-02-CARD", "variant": "cover2", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-02-CARD · 圖片佔位 · LUMIQ Playing Cards"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ Playing Cards"},
+          {"kind": "accessoryByline", "tag": "span", "text": "A deck for family game time"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "Price: TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "Expected to launch in 2027"},
+          {"kind": "accessoryCta", "tag": "span", "text": "View details"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 2, "to": "friends/collector-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-03-CARD", "variant": "cover3", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-03-CARD · 圖片佔位 · LUMIQ Collector Cards"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ Collector Cards"},
+          {"kind": "accessoryByline", "tag": "span", "text": "228 cards of the six friends"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "Price: TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "Expected to launch in 2027"},
+          {"kind": "accessoryCta", "tag": "span", "text": "View details"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 3, "to": "friends/emotion-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-04-CARD", "variant": "cover4", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-04-CARD · 圖片佔位 · LUMIQ Emotion Cards"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ Emotion Cards"},
+          {"kind": "accessoryByline", "tag": "span", "text": "52 cards for talking about feelings"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "Price: TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "Expected to launch in 2027"},
+          {"kind": "accessoryCta", "tag": "span", "text": "View details"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "comparison", "tag": "section", "children": [
+    {"kind": "compareWrap", "tag": "div", "children": [
+      {"kind": "compareTitle", "tag": "h2", "text": "Which one is for you?"},
+      {"kind": "scroll", "tag": "div", "children": [
+        {"kind": "grid", "tag": "div", "children": [
+          {"kind": "columns", "tag": "div", "children": [
+            {"kind": "column", "tag": "span", "text": "PRODUCT"},
+            {"kind": "column", "tag": "span", "text": "FOR"},
+            {"kind": "column", "tag": "span", "text": "PRICE"},
+            {"kind": "column", "tag": "span", "text": "WHERE"},
+            {"kind": "column", "tag": "span", "text": "WHAT IT DOES"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 0, "product": "tablet", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "cell", "tag": "span", "text": "Children 3+ and parents"},
+            {"kind": "rowPrice", "tag": "span", "text": "MSRP $599"},
+            {"kind": "cell", "tag": "span", "text": "At home"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "Story-first learning with parent controls"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 1, "product": "ola", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "cell", "tag": "span", "text": "Every age"},
+            {"kind": "rowPrice", "tag": "span", "text": "MSRP $799"},
+            {"kind": "cell", "tag": "span", "text": "At home"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "Conversation, emotional support, reminders and calendar"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 2, "product": "ola-go", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "cell", "tag": "span", "text": "Everyone"},
+            {"kind": "rowPrice", "tag": "span", "text": "MSRP $139 · Included with LumiqOla"},
+            {"kind": "cell", "tag": "span", "text": "On the move"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "Takes your character outdoors, with a loud SOS alarm"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 3, "product": "nest", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "cell", "tag": "span", "text": "The household"},
+            {"kind": "rowPrice", "tag": "span", "text": "MSRP $289"},
+            {"kind": "cell", "tag": "span", "text": "In the kitchen"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "AI meal planning and a family calendar"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 4, "product": "band", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "cell", "tag": "span", "text": "Everyone"},
+            {"kind": "rowPrice", "tag": "span", "text": "Price to be announced"},
+            {"kind": "cell", "tag": "span", "text": "On you"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "Tracks sleep and activity, and adds context to meals"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 5, "product": "toy", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "cell", "tag": "span", "text": "Children 3+"},
+            {"kind": "rowPrice", "tag": "span", "text": "MSRP $39"},
+            {"kind": "cell", "tag": "span", "text": "At play"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "A plush friend you can talk with"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 6, "product": "print", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "cell", "tag": "span", "text": "Children and parents"},
+            {"kind": "rowPrice", "tag": "span", "text": "US$59"},
+            {"kind": "cell", "tag": "span", "text": "On the shelf"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "Turns a story into a hardcover keepsake"}
+          ]},
+          {"kind": "rule", "tag": "div"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

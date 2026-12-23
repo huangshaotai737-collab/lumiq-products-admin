@@ -1,0 +1,269 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqPrint"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "PRT-G01", "variant": "mainImage7", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-G01】建議放：產品主視覺——LumiqPrint 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現《小紅帽》ImagiMe 精裝書封面。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqPrint"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G01", "index": 0, "label": "Image 1", "variant": "thumbnail8", "text": "PRT-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "PRT-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "PRT-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "PRT-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "COMING SOON"},
+        {"kind": "name", "tag": "h1", "text": "LumiqPrint", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · Keepsake books"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "A personalized story becomes a physical keepsake."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "US$59"},
+          {"kind": "release", "tag": "span", "text": "An optional add-on for books made with ImagiMe on LumiqTablet. Limited-time free shipping. Free shipping applies to the contiguous US only. Not on sale yet. Expected to launch in 2027."}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "Your child, the hero."},
+    {"kind": "lead", "tag": "p", "text": "A story to keep. A memory to treasure."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "PRT-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqPrint"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "From ImagiMe to hardcover"},
+        {"kind": "storyText", "tag": "p", "text": "Print the custom book you made with ImagiMe on LumiqTablet as a premium hardcover, if you choose."}
+      ]},
+      {"kind": "panorama", "tag": "div", "media": "PRT-B01", "variant": "panorama2", "effect": "rz", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B01】LumiqTablet 上以孩子為主角的 ImagiMe《小紅帽》，一個箭頭指向旁邊的精裝書實物。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "PRT-B02", "variant": "illustration7", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B02】精裝書翻開的跨頁：孩子的 ImagiMe 臉孔出現在小紅帽與大野狼的對頁上。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Personalized main character"},
+          {"kind": "featureDesc", "tag": "p", "text": "Your child stars in the story."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "PRT-B03", "variant": "illustration8", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B03】精裝書封面特寫：燙金書名、厚實紙張與書背，擺在書架上。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "High-quality hardcover"},
+          {"kind": "featureDesc", "tag": "p", "text": "Made to sit on the shelf for years."}
+        ]}
+      ]}
+    ]},
+    {"kind": "dark", "tag": "div", "effect": "rv", "children": [
+      {"kind": "darkWrap", "tag": "div", "children": [
+        {"kind": "darkCopy", "tag": "div", "children": [
+          {"kind": "darkTitle", "tag": "h3", "text": "Delivered to your door"},
+          {"kind": "darkIntro", "tag": "p", "text": "A keepsake, not just content."}
+        ]},
+        {"kind": "darkMedia", "tag": "div", "media": "PRT-B04", "variant": "darkMedia2", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B04】一個包裝紙盒送到家門口，孩子開箱拿出 ImagiMe 精裝書（深色背景）。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "STORY TIME"},
+        {"kind": "pairingTitle", "tag": "span", "text": "A child explores a story with a parent. Their story can become a personalized hardcover keepsake."}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "PRT-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-S01】建議放：LumiqTablet 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqTablet"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "Works with"},
+        {"kind": "learn", "tag": "button", "to": "tablet", "variant": "learn2", "text": "LumiqTablet"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqPrint"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Requires"},
+        {"kind": "definition", "tag": "span", "text": "LumiqTablet"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Format"},
+        {"kind": "definition", "tag": "span", "text": "Premium hardcover"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Story source"},
+        {"kind": "definition", "tag": "span", "text": "ImagiMe on LumiqTablet"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Personalization"},
+        {"kind": "definition", "tag": "span", "text": "Child as main character"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Fulfillment"},
+        {"kind": "definition", "tag": "span", "text": "Home delivery (limited-time free shipping; contiguous US only)"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Book size"},
+        {"kind": "definition", "tag": "span", "text": "19.5 × 19.5 cm (approx. 7.7 × 7.7 in)*"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Page count"},
+        {"kind": "definition", "tag": "span", "text": "20 pages*"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "Works with the LUMIQ STUDIO app"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "* Preliminary specifications. Final book size and page count may change before production."}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqPrint"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "A printed hardcover of a custom book you made with ImagiMe on LumiqTablet. It is an optional add-on.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is LumiqPrint?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "Create a custom book with ImagiMe on LumiqTablet, then choose to add on a printed copy.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How do I get one?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "Yes. LumiqPrint prints books made with ImagiMe on LumiqTablet.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Do I need LumiqTablet?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "US$59 per hardcover book, with limited-time free shipping (contiguous US only).", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How much does it cost?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "Story-first learning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "A companion for every age"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "Companion on the move"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family planning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "A friend to talk with"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

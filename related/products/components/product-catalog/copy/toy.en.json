@@ -1,0 +1,296 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqToy"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "TOY-G01", "variant": "mainImage6", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-G01】建議放：產品主視覺——LumiqToy 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現LUMI 絨毛玩偶。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqToy"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G01", "index": 0, "label": "Image 1", "variant": "thumbnail7", "text": "TOY-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "TOY-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "TOY-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "TOY-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "COMING SOON"},
+        {"kind": "name", "tag": "h1", "text": "LumiqToy", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · A friend to talk with"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "A talking plush from the LUMIQ Friends family."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "MSRP $39"},
+          {"kind": "release", "tag": "span", "text": "Not on sale yet. Expected to launch in 2027."}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "Friend: LUMI"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "LUMI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch3"},
+              {"kind": "variantName", "tag": "span", "text": "LUMI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "NINI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch4"},
+              {"kind": "variantName", "tag": "span", "text": "NINI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "NANA", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch5"},
+              {"kind": "variantName", "tag": "span", "text": "NANA"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "KABI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch6"},
+              {"kind": "variantName", "tag": "span", "text": "KABI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 4, "label": "BRAVE", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch7"},
+              {"kind": "variantName", "tag": "span", "text": "BRAVE"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 5, "label": "BOBO", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch8"},
+              {"kind": "variantName", "tag": "span", "text": "BOBO"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "A plush friend who talks back."},
+    {"kind": "lead", "tag": "p", "text": "The LUMIQ Friends, as plush toys you can talk with."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "TOY-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqToy"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B01", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TOY-B01（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Six friends to choose from"},
+          {"kind": "featureDesc", "tag": "p", "text": "LumiqToy is the plush version of our LUMIQ Friends. Six friends to choose from. They look different from one another, and every one of them is ready to talk and keep you company."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B02", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B02】孩子抱著 LUMI 絨毛玩具說悄悄話，玩具耳朵亮起小燈，旁邊有對話泡泡。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Talk, and it talks back"},
+          {"kind": "featureDesc", "tag": "p", "text": "Chat with your friend anytime. LumiqToy listens and answers, a companion to talk with, day after day."},
+          {"kind": "note", "tag": "p", "text": "Note: LumiqToy works online. Without an internet connection, it only has a few built-in phrases."}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Choose a mode"},
+          {"kind": "cardDesc", "tag": "p", "text": "Set how your friend talks and plays in the LUMIQ STUDIO app."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B03", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B03】LUMIQ STUDIO App 的互動模式選單（故事、聊天、遊戲），旁邊擺著 NANA 絨毛玩具。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Choose a voice"},
+          {"kind": "cardDesc", "tag": "p", "text": "Pick a voice for your friend from a few options in the LUMIQ STUDIO app."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B04", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TOY-B04】LUMIQ STUDIO App 的聲音選項（三張聲音卡片），旁邊擺著 BRAVE 絨毛玩具。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "A FRIEND TO TALK WITH"},
+        {"kind": "pairingTitle", "tag": "span", "text": "A soft friend to talk with, play with, and keep close."}
+      ]},
+      {"kind": "pairingAside", "tag": "div"}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Age"},
+        {"kind": "definition", "tag": "span", "text": "3+"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Characters"},
+        {"kind": "definition", "tag": "span", "text": "Six LUMIQ Friends"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Interaction"},
+        {"kind": "definition", "tag": "span", "text": "Talk and listen"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "LUMIQ STUDIO app: modes and voice settings"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Connection"},
+        {"kind": "definition", "tag": "span", "text": "Online; a few built-in phrases offline"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "Ages 3 and up.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What ages is it for?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "A plush toy from the LUMIQ Friends family that you can talk with.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is LumiqToy?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "Six LUMIQ Friends. They look different from one another, and all of them can talk.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Which friends can I choose?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "Yes. Without an internet connection, it only has a few built-in phrases.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Does it need the internet?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "In the LUMIQ STUDIO app on your phone, you can choose a mode and a voice.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How do I set modes and voices?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "Every LumiqToy comes with 60 minutes of conversation once you buy it and link it to your account. When they are used up, you can add more with Q Points: 50 conversations for 10 Q Points.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "How long can I chat?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "Not yet. MSRP $39. Expected to launch in 2027. Subscribe at the bottom of the page for launch updates.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I buy it now?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "Story-first learning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "A companion for every age"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "Companion on the move"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family planning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "Keepsake books"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

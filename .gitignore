@@ -1,0 +1,39 @@
+.DS_Store
+Thumbs.db
+.playwright-cli/
+tmp/
+*.log
+
+# 避免把迁移包再次装进仓库
+output/交付/LumiQ-Codex-接力包-*.zip
+output/交付/LumiQ-Codex-接力包-*.zip.sha256
+
+# 本机配置、登录信息和密钥
+.env
+.env.*
+!.env.example
+config/
+**/config/mcporter.json
+
+
+# Task-owned local platform runtime, credentials and verification evidence
+.lumiq-local/
+
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Derived R2 compatibility files for contract checks
+/related/website/lib/generated/platform/
+
+# Host-specific deployment settings and data
+*.env
+*.env.local
+*.pem
+*.key
+*.p12
+*.tgz
+*.zip
+supabase/.temp/
+supabase/.branches/

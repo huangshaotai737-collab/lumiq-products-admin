@@ -1,0 +1,266 @@
+[
+  {"kind": "intro", "tag": "section", "children": [
+    {"kind": "banner", "tag": "div", "effect": "rv", "children": [
+      {"kind": "eyebrow", "tag": "p", "text": "PRODUCTS"},
+      {"kind": "heading", "tag": "h1", "text": "認識 LUMIQ 家族", "children": [
+        {"kind": "seo", "tag": "span", "effect": "sr", "text": " · LUMIQ STUDIO PRODUCTS"}
+      ]},
+      {"kind": "subtitle", "tag": "p", "text": "七項產品\n一個帳號、一個 App"}
+    ]}
+  ]},
+  {"kind": "list", "tag": "section", "children": [
+    {"kind": "filters", "tag": "div", "children": [
+      {"kind": "filter", "tag": "button", "index": 0, "text": "全部"},
+      {"kind": "filter", "tag": "button", "index": 1, "text": "給孩子"},
+      {"kind": "filter", "tag": "button", "index": 2, "text": "給所有人"},
+      {"kind": "filter", "tag": "button", "index": 3, "text": "LUMIQ Friends 配件"}
+    ]},
+    {"kind": "row", "tag": "div", "index": 0, "product": "tablet", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-01", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-01】建議放：孩子窩在沙發用橘色 LumiqTablet 讀《小紅帽》，爸媽在旁邊陪讀。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqTablet"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給孩子和爸媽"},
+        {"kind": "product", "tag": "h2", "text": "LumiqTablet"},
+        {"kind": "description", "tag": "p", "text": "從故事開始學習\n孩子自己選\n家長把關"},
+        {"kind": "cardPrice", "tag": "p", "text": "建議售價 NT$18,990 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "tablet", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 1, "product": "ola", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-02", "variant": "poster2", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-02】建議放：LumiqOla 放在客廳邊桌，LUMI 在透明罩內發光，長輩坐在旁邊和它聊天。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOla"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給每個年齡的人"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOla"},
+        {"kind": "description", "tag": "p", "text": "一路陪著你：是助理、是管家\n也是陪你做任何事的夥伴"},
+        {"kind": "cardPrice", "tag": "p", "text": "建議售價 NT$25,990 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 2, "product": "ola-go", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-03", "variant": "poster3", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-03】建議放：LumiqOlaGo 掛在孩子的書包上，圓形螢幕上是 KABI。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOlaGo"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給所有人\n帶著走"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOlaGo"},
+        {"kind": "description", "tag": "p", "text": "把 Ola 的陪伴\n帶出家門"},
+        {"kind": "cardPrice", "tag": "p", "text": "建議售價 NT$4,490 · 隨 LumiqOla 附贈 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "ola-go", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 3, "product": "nest", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-04", "variant": "poster4", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-04】建議放：廚房流理台上的 LumiqOrb 顯示全家行事曆，一家人準備晚餐。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqOrb"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給全家共用的日常"},
+        {"kind": "product", "tag": "h2", "text": "LumiqOrb"},
+        {"kind": "description", "tag": "p", "text": "全家的看板中心\n把大家聚在一起"},
+        {"kind": "cardPrice", "tag": "p", "text": "建議售價 NT$8,990 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "nest", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 4, "product": "band", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-05", "variant": "poster5", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-05】建議放：手腕戴著 LumiqBand 的大人，旁邊手機 App 顯示家庭狀態。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqBand"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給在意家人狀態的人"},
+        {"kind": "product", "tag": "h2", "text": "LumiqBand"},
+        {"kind": "description", "tag": "p", "text": "活動與休息的訊號\n讓家庭作息更有依據"},
+        {"kind": "cardPrice", "tag": "p", "text": "售價尚未公布 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "band", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 5, "product": "toy", "variant": "row2", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-06", "variant": "poster6", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-06】建議放：孩子抱著 LUMI 絨毛玩具 LumiqToy 說悄悄話。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqToy"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給孩子"},
+        {"kind": "product", "tag": "h2", "text": "LumiqToy"},
+        {"kind": "description", "tag": "p", "text": "LUMIQ Friends 家族的聊天娃娃"},
+        {"kind": "cardPrice", "tag": "p", "text": "建議售價 NT$1,590 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "toy", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "row", "tag": "div", "index": 6, "product": "print", "effect": "rv", "children": [
+      {"kind": "poster", "tag": "div", "media": "PRD-07", "variant": "poster7", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRD-07】建議放：一本 ImagiMe 精裝書《小紅帽》（孩子是主角）擺在書架上。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位 · LumiqPrint"}
+        ]}
+      ]},
+      {"kind": "summary", "tag": "div", "children": [
+        {"kind": "audience", "tag": "p", "text": "給值得留下來的故事"},
+        {"kind": "product", "tag": "h2", "text": "LumiqPrint"},
+        {"kind": "description", "tag": "p", "text": "專屬故事\n變成摸得到的珍藏"},
+        {"kind": "cardPrice", "tag": "p", "text": "NT$1,399 · 預計 2027 年上市"},
+        {"kind": "actions", "tag": "div", "children": [
+          {"kind": "detail", "tag": "button", "to": "print", "text": "查看詳情"}
+        ]}
+      ]}
+    ]},
+    {"kind": "accessoriesGrid", "tag": "div", "children": [
+      {"kind": "accessoryCard", "tag": "button", "index": 0, "to": "friends/pouch", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-01-CARD", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-01-CARD · 圖片佔位 · OlaGo 娃包"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "OlaGo 娃包"},
+          {"kind": "accessoryByline", "tag": "span", "text": "OlaGo 帶著走"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "價格：TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "預計 2027 年上市"},
+          {"kind": "accessoryCta", "tag": "span", "text": "看介紹"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 1, "to": "friends/playing-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-02-CARD", "variant": "cover2", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-02-CARD · 圖片佔位 · LUMIQ 撲克牌"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ 撲克牌"},
+          {"kind": "accessoryByline", "tag": "span", "text": "全家一起玩的一副牌"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "價格：TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "預計 2027 年上市"},
+          {"kind": "accessoryCta", "tag": "span", "text": "看介紹"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 2, "to": "friends/collector-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-03-CARD", "variant": "cover3", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-03-CARD · 圖片佔位 · LUMIQ 收藏卡"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ 收藏卡"},
+          {"kind": "accessoryByline", "tag": "span", "text": "六位朋友的 228 張卡"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "價格：TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "預計 2027 年上市"},
+          {"kind": "accessoryCta", "tag": "span", "text": "看介紹"}
+        ]}
+      ]},
+      {"kind": "accessoryCard", "tag": "button", "index": 3, "to": "friends/emotion-cards", "effect": "rv", "children": [
+        {"kind": "cover", "tag": "span", "media": "ACC-04-CARD", "variant": "cover4", "children": [
+          {"kind": "coverLabel", "tag": "span", "text": "ACC-04-CARD · 圖片佔位 · LUMIQ 情緒卡"}
+        ]},
+        {"kind": "accessoryInfo", "tag": "span", "children": [
+          {"kind": "accessoryName", "tag": "span", "text": "LUMIQ 情緒卡"},
+          {"kind": "accessoryByline", "tag": "span", "text": "52 張聊心情的卡片"},
+          {"kind": "accessoryPrice", "tag": "span", "text": "價格：TBC"},
+          {"kind": "accessoryDate", "tag": "span", "text": "預計 2027 年上市"},
+          {"kind": "accessoryCta", "tag": "span", "text": "看介紹"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "comparison", "tag": "section", "children": [
+    {"kind": "compareWrap", "tag": "div", "children": [
+      {"kind": "compareTitle", "tag": "h2", "text": "哪一個適合你？"},
+      {"kind": "scroll", "tag": "div", "children": [
+        {"kind": "grid", "tag": "div", "children": [
+          {"kind": "columns", "tag": "div", "children": [
+            {"kind": "column", "tag": "span", "text": "產品"},
+            {"kind": "column", "tag": "span", "text": "適合誰"},
+            {"kind": "column", "tag": "span", "text": "價格"},
+            {"kind": "column", "tag": "span", "text": "用在哪"},
+            {"kind": "column", "tag": "span", "text": "做什麼"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 0, "product": "tablet", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "cell", "tag": "span", "text": "3 歲以上孩子和爸媽"},
+            {"kind": "rowPrice", "tag": "span", "text": "建議售價 NT$18,990"},
+            {"kind": "cell", "tag": "span", "text": "在家"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "從故事開始學習\n家長把關"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 1, "product": "ola", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "cell", "tag": "span", "text": "每個年齡"},
+            {"kind": "rowPrice", "tag": "span", "text": "建議售價 NT$25,990"},
+            {"kind": "cell", "tag": "span", "text": "在家"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "對話、情緒安撫、提醒與行事曆"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 2, "product": "ola-go", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "cell", "tag": "span", "text": "所有人"},
+            {"kind": "rowPrice", "tag": "span", "text": "建議售價 NT$4,490 · 隨 LumiqOla 附贈"},
+            {"kind": "cell", "tag": "span", "text": "出門在外"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "帶著角色出門\n還有大聲 SOS 警報"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 3, "product": "nest", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "cell", "tag": "span", "text": "一家人"},
+            {"kind": "rowPrice", "tag": "span", "text": "建議售價 NT$8,990"},
+            {"kind": "cell", "tag": "span", "text": "在廚房"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "AI 菜單規劃與家庭行事曆"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 4, "product": "band", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "cell", "tag": "span", "text": "所有人"},
+            {"kind": "rowPrice", "tag": "span", "text": "售價尚未公布"},
+            {"kind": "cell", "tag": "span", "text": "戴在身上"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "記錄睡眠與活動\n替晚餐補上情境"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 5, "product": "toy", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "cell", "tag": "span", "text": "3 歲以上孩子"},
+            {"kind": "rowPrice", "tag": "span", "text": "建議售價 NT$1,590"},
+            {"kind": "cell", "tag": "span", "text": "玩的時候"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "可以聊天的娃娃朋友"}
+          ]},
+          {"kind": "compareRow", "tag": "button", "index": 6, "product": "print", "children": [
+            {"kind": "rowName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "cell", "tag": "span", "text": "孩子和爸媽"},
+            {"kind": "rowPrice", "tag": "span", "text": "NT$1,399"},
+            {"kind": "cell", "tag": "span", "text": "在書架上"},
+            {"kind": "cell", "tag": "span", "variant": "cell2", "text": "把故事變成一本精裝書"}
+          ]},
+          {"kind": "rule", "tag": "div"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

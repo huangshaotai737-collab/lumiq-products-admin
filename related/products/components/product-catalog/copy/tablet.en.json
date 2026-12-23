@@ -1,0 +1,442 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "Products"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqTablet"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "TAB-G01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-G01】建議放：產品主視覺——LumiqTablet 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現《小紅帽》故事頁。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqTablet"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G01", "index": 0, "label": "Image 1", "text": "TAB-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "TAB-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "TAB-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "TAB-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "NOW CROWDFUNDING"},
+        {"kind": "name", "tag": "h1", "text": "LumiqTablet", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · Story-first learning"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "Story-first learning with child-led choices and parent controls."},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "Crowdfunding price $359"},
+          {"kind": "release", "tag": "span", "text": "MSRP $599. Now crowdfunding. Expected to launch in 2027."}
+        ]},
+        {"kind": "campaign", "tag": "div", "children": [
+          {"kind": "deposit", "tag": "span", "decorative": true, "text": "$1"},
+          {"kind": "campaignBody", "tag": "span", "children": [
+            {"kind": "campaignTitle", "tag": "span", "text": "Reserve for $1. Get $134 in accessories."},
+            {"kind": "campaignNotes", "tag": "span", "text": "VIP reservation includes a case stand, a screen protector and 1 LumiqPrint book. $134 value."}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "Quantity"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "Save to cart"},
+          {"kind": "vip", "tag": "span", "text": "Reserve for $1 (VIP) →"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "kicker", "tag": "span", "text": "LumiqTablet · Story-first learning"},
+    {"kind": "title", "tag": "h2", "text": "Turn screen time into story time"},
+    {"kind": "lead", "tag": "p", "text": "An AI learning tablet for kids, built around stories, interaction, and imagination."}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "TAB-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqTablet"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Paper-Like Reading"},
+          {"kind": "cardDesc", "tag": "p", "text": "A paper-like screen protector gives the screen the feel of paper, for comfortable, focused reading."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B01", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B01】橘色 LumiqTablet 螢幕特寫，貼著紙感保護貼，畫面是《小紅帽》內頁（小紅帽提著籃子走進森林），孩子的手指正在翻頁；旁邊放一本實體繪本對照質感。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "footnote", "tag": "p", "text": "SGS tested: blocks 96.12%–96.49% of 380–400 nm light (ASTM E903-20). Report no. XMIN2512001622PL02_CN"}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Distraction-Free System"},
+          {"kind": "cardDesc", "tag": "p", "text": "No ads. No open web. No third-party apps."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B02", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B02】LumiqTablet 桌面畫面：只有「故事書庫」「LUMIQ Friends」「ImagiMe」三個圖示，旁邊並排三個打叉的小圖示：廣告、瀏覽器、第三方 App。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "Parents Zone"},
+          {"kind": "cardDesc", "tag": "p", "text": "Parents can filter by age, set usage time, and see their child’s reading history."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B03", "variant": "featureImage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B03】家長手機上的「家長專區」畫面：年齡篩選、使用時間設定、閱讀紀錄；旁邊的 LumiqTablet 正在播放《三隻小豬》。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B04", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B04】LumiqTablet 橫放，書庫畫面排著經典故事封面：《小紅帽》《三隻小豬》《灰姑娘》《傑克與魔豆》。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Classic Stories"},
+          {"kind": "featureTitle", "tag": "h3", "text": "A curated library of classic stories"},
+          {"kind": "featureDesc", "tag": "p", "text": "Storybooks from around the world, with new titles added every month, so children can lose themselves in the story."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B05", "variant": "illustration2", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B05】孩子的照片在 LumiqTablet 上變成《小紅帽》的主角，大野狼從樹後探頭；右下角小圖是原本的孩子照片，呈現「我變成故事主角」。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "ImagiMe"},
+          {"kind": "featureTitle", "tag": "h3", "text": "Your child becomes the main character"},
+          {"kind": "featureDesc", "tag": "p", "text": "Put photos of your child and your family into the story. They become the main characters, and the story becomes truly your own."},
+          {"kind": "learn", "tag": "button", "to": "print", "text": "Print it as a keepsake hardcover book: LumiqPrint  →"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B06", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TAB-B06（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "LumiqOriginal"},
+          {"kind": "featureTitle", "tag": "h3", "text": "Lumiq Core Skills™"},
+          {"kind": "featureDesc", "tag": "p", "text": "Six core skills woven into stories children love, built on the idea of social-emotional learning (SEL). Six companions help children grow and enjoy learning: understanding emotions, self-control, focus and planning, memory, flexible thinking, and connecting with others."}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Retale"},
+          {"kind": "cardTitle", "tag": "h4", "text": "Choose your own path"},
+          {"kind": "cardDesc", "tag": "p", "text": "Children decide what happens next at every turn of the story. Different choices lead to different endings, even for the classics."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B07", "variant": "featureImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B07】LumiqTablet 上《小紅帽》走到岔路，畫面下方兩顆按鈕「走大路」「走小路」，大野狼藏在小路旁，孩子的手指正要點選。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Custom Voice"},
+          {"kind": "cardTitle", "tag": "h4", "text": "Your voice at storytime"},
+          {"kind": "cardDesc", "tag": "p", "text": "Record a voice once, and your child can choose it to read any story aloud. Even when you are far away, you are still there."}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B08", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B08】媽媽對著手機錄音（畫面有聲波），孩子窩在沙發用 LumiqTablet 聽《小紅帽》，螢幕標示「用媽媽的聲音朗讀」。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "footnote", "tag": "p", "text": "Please record someone’s voice only with their consent. Voices are generated with AI, so they may sound slightly different from the real person."}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B09", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TAB-B09（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "Pair with LumiqOla"},
+          {"kind": "featureDesc", "tag": "p", "text": "Pair LumiqTablet with LumiqOla, and the characters in your stories are projected onto Ola. They are ready to talk and play with your child."},
+          {"kind": "learn", "tag": "button", "to": "ola", "text": "Meet LumiqOla →"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "pairings", "tag": "section", "children": [
+    {"kind": "paired", "tag": "div", "children": [
+      {"kind": "pairIntro", "tag": "div", "children": [
+        {"kind": "pairTitle", "tag": "h2", "text": "LumiqTablet: A learning ecosystem that grows with every child"}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X01", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X01】LumiqTablet 上的 LumiqLesson：NANA 用披薩切片的故事講解分數，孩子在旁邊作答。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "LumiqLesson"},
+            {"kind": "pairBody", "tag": "p", "text": "Helps children learn any subject, step by step, with everyday examples. Even if parents don’t speak a second language, children can keep learning in that language with LumiqTablet. Math is taught through stories too."}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "variant": "pairLayout2", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X02", "variant": "pairImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X02】LumiqTablet 螢幕顯示「今天閱讀 10 分鐘，獲得 Q 幣」的動畫，BOBO 在旁邊拍手。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "Reading rewards"},
+            {"kind": "pairBody", "tag": "p", "text": "Using LumiqTablet every day earns Q Points. Redeem them for ImagiMe stories or a custom voice."}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X03", "variant": "pairImage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X03】孩子和爸媽一起在 LumiqTablet 上編寫《小紅帽》的新結局並投稿，旁邊是世界地圖上各地小朋友的作品。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "Global Young Authors"},
+            {"kind": "pairBody", "tag": "p", "text": "Children and parents turn ideas into stories and share them through Young Authors publication and contests."}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "variant": "pairLayout2", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X04", "variant": "pairImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X04】老師在電腦上傳教材，孩子的 LumiqTablet 跳出 KABI 提示：「老師有新教材」。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "Teacher-uploaded materials"},
+            {"kind": "pairBody", "tag": "p", "text": "Teachers upload learning materials. When children get stuck, LUMIQ Tutor explains in a way that makes sense to them."}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "STORY TIME"},
+        {"kind": "pairingTitle", "tag": "span", "text": "A child explores a story with a parent. Their story can become a personalized hardcover keepsake."}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "TAB-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-S01】建議放：LumiqPrint 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqPrint"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "Works with"},
+        {"kind": "learn", "tag": "button", "to": "print", "variant": "learn2", "text": "LumiqPrint"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqTablet"},
+    {"kind": "specTitle", "tag": "h2", "text": "Specs"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Age"},
+        {"kind": "definition", "tag": "span", "text": "3+"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Platform"},
+        {"kind": "definition", "tag": "span", "text": "Android 16"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Memory"},
+        {"kind": "definition", "tag": "span", "text": "64 GB storage (thousands of illustrated books)"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Expansion"},
+        {"kind": "definition", "tag": "span", "text": "microSD up to 1 TB"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Battery life"},
+        {"kind": "definition", "tag": "span", "text": "Up to 10 hours"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Wireless"},
+        {"kind": "definition", "tag": "span", "text": "Wi-Fi 2.4/5 GHz; Bluetooth 5.0"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Cameras"},
+        {"kind": "definition", "tag": "span", "text": "Front 5MP; rear 8MP"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Certification"},
+        {"kind": "definition", "tag": "span", "text": "FCC, CE, TÜV Low Blue Light"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "Works with the LUMIQ STUDIO app"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "Launch"},
+        {"kind": "definition", "tag": "span", "text": "Expected in 2027"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "Family controls: no ads or open web."}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqTablet"},
+    {"kind": "faqTitle", "tag": "h2", "text": "Frequently asked questions"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "Ages 3 and up.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What ages is it for?"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "Children, with parents reading along. Parents choose content and screen time.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Who is LumiqTablet for?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "No ads, no open web and no third-party apps.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Does it have ads or open web?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "Yes. Record your voice and stories are read in it, even when you are away. The One plan includes 10 custom voice generations a month.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I read to my child in my own voice?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "Personalized stories with your child as the main character. The One plan includes 5 a month.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "What is ImagiMe?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "Yes. The LumiqOla connection is included with the One plan.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Does it work with LumiqOla?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "LumiqTablet is crowdfunding now at USD 359. MSRP is USD 599. You can also reserve with a USD 1 VIP deposit and get USD 134 in accessories: a case stand, a screen protector and 1 LumiqPrint book. Expected to launch in 2027.", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "Can I buy it now?"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "Still have a question?"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "More from LUMIQ"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "A companion for every age"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "Companion on the move"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family planning"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "Family context sensor"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "A friend to talk with"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "Keepsake books"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "Be part of what comes next"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "Email address"},
+        {"kind": "email", "tag": "input", "placeholder": "Email address"},
+        {"kind": "join", "tag": "button", "text": "Join the waitlist"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "Launch updates only. Unsubscribe anytime."}
+    ]}
+  ]}
+]

@@ -1,0 +1,88 @@
+[
+  {"kind": "accessoryHero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "variant": "crumbs2", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "accessories", "tag": "button", "to": "friends", "text": "LUMIQ Friends 配件"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LUMIQ 撲克牌"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ACC-02-G01", "variant": "mainImage9", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ACC-02-G01】建議放：產品主視覺——LUMIQ 撲克牌。一副 LUMIQ 撲克牌攤成扇形，牌面是六位朋友 LUMI、NINI、NANA、KABI、BRAVE、BOBO 的角色圖。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位 · LUMIQ 撲克牌"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-02-G01", "index": 0, "label": "Image 1", "variant": "thumbnail10", "text": "ACC-02-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-02-G02", "index": 1, "label": "Image 2", "variant": "thumbnail11", "text": "ACC-02-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-02-G03", "index": 2, "label": "Image 3", "variant": "thumbnail12", "text": "ACC-02-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-02-G04", "index": 3, "label": "Image 4", "variant": "thumbnail9", "text": "ACC-02-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "variant": "name2", "text": "LUMIQ 撲克牌", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · "}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "LUMIQ 主題的撲克牌，適合全家一起玩。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "價格：TBC"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣。 預計 2027 年上市"}
+        ]},
+        {"kind": "facts", "tag": "div", "children": [
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "搭配"},
+            {"kind": "value", "tag": "span", "text": "LUMIQ Friends"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "accessoryFeatures", "tag": "section", "children": [
+    {"kind": "accessoryRow", "tag": "div", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-02-C01", "variant": "accessoryImage2", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-02-C01】圖片佔位 · LUMIQ 撲克牌 1：全家圍著桌子玩 LUMIQ 撲克牌，牌面是 NANA 與 KABI。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "一起玩牌"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "一副 LUMIQ 風格的撲克牌，全家熟悉的牌類遊戲都能玩。"}
+      ]}
+    ]},
+    {"kind": "accessoryRow", "tag": "div", "variant": "accessoryRow2", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-02-C02", "variant": "accessoryImage3", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-02-C02】圖片佔位 · LUMIQ 撲克牌 2：牌桌中央放大一張 LUMI 的牌，孩子和大人笑著看。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "牌桌上的好朋友"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "LUMIQ Friends 陪你們度過遊戲時光，大人小孩都適合。"}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

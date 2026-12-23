@@ -1,0 +1,269 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqPrint"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "PRT-G01", "variant": "mainImage7", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-G01】建議放：產品主視覺——LumiqPrint 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現《小紅帽》ImagiMe 精裝書封面。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqPrint"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G01", "index": 0, "label": "Image 1", "variant": "thumbnail8", "text": "PRT-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "PRT-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "PRT-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "PRT-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "PRT-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqPrint", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 珍藏繪本"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "專屬故事\n變成摸得到的珍藏"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "NT$1,399"},
+          {"kind": "release", "tag": "span", "text": "購買 LumiqTablet 後\n可選擇加購\n把 ImagiMe 專屬書印出來\n限時免運\n尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "你的孩子\n就是主角"},
+    {"kind": "lead", "tag": "p", "text": "把故事留下來\n把回憶收藏起來"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "PRT-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqPrint"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "從 ImagiMe 到精裝書"},
+        {"kind": "storyText", "tag": "p", "text": "把你用 LumiqTablet 的 ImagiMe 做出來的專屬書\n選擇加購印成精裝書"}
+      ]},
+      {"kind": "panorama", "tag": "div", "media": "PRT-B01", "variant": "panorama2", "effect": "rz", "children": [
+        {"kind": "prompt", "tag": "span", "children": [
+          {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B01】LumiqTablet 上以孩子為主角的 ImagiMe《小紅帽》，一個箭頭指向旁邊的精裝書實物。"},
+          {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "PRT-B02", "variant": "illustration7", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B02】精裝書翻開的跨頁：孩子的 ImagiMe 臉孔出現在小紅帽與大野狼的對頁上。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "專屬主角"},
+          {"kind": "featureDesc", "tag": "p", "text": "故事裡的主角\n就是你的孩子"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "PRT-B03", "variant": "illustration8", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B03】精裝書封面特寫：燙金書名、厚實紙張與書背，擺在書架上。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "高品質精裝"},
+          {"kind": "featureDesc", "tag": "p", "text": "擺在書架上\n珍藏好多年"}
+        ]}
+      ]}
+    ]},
+    {"kind": "dark", "tag": "div", "effect": "rv", "children": [
+      {"kind": "darkWrap", "tag": "div", "children": [
+        {"kind": "darkCopy", "tag": "div", "children": [
+          {"kind": "darkTitle", "tag": "h3", "text": "送到家門口"},
+          {"kind": "darkIntro", "tag": "p", "text": "不只是內容\n是能收藏的紀念"}
+        ]},
+        {"kind": "darkMedia", "tag": "div", "media": "PRT-B04", "variant": "darkMedia2", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-B04】一個包裝紙盒送到家門口，孩子開箱拿出 ImagiMe 精裝書（深色背景）。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "故事時間"},
+        {"kind": "pairingTitle", "tag": "span", "text": "孩子和爸媽一起讀故事\n還能把這個故事做成專屬精裝書"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "PRT-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【PRT-S01】建議放：LumiqTablet 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqTablet"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "搭配使用"},
+        {"kind": "learn", "tag": "button", "to": "tablet", "variant": "learn2", "text": "LumiqTablet"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqPrint"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "需搭配"},
+        {"kind": "definition", "tag": "span", "text": "LumiqTablet"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "形式"},
+        {"kind": "definition", "tag": "span", "text": "精裝書"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "故事來源"},
+        {"kind": "definition", "tag": "span", "text": "LumiqTablet 上的 ImagiMe"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "客製化"},
+        {"kind": "definition", "tag": "span", "text": "孩子為主角"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "配送"},
+        {"kind": "definition", "tag": "span", "text": "送貨到府（限時免運）"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "書本尺寸"},
+        {"kind": "definition", "tag": "span", "text": "19.5 × 19.5 cm (approx. 7.7 × 7.7 in)*"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "頁數"},
+        {"kind": "definition", "tag": "span", "text": "20 頁*"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "整合於 LUMIQ STUDIO App"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "* 目前為初步規格\n量產前書本尺寸與頁數可能調整"}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqPrint"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "把你用 LumiqTablet 的 ImagiMe 做出來的專屬書\n印成一本精裝書收藏\n可以自己選擇要不要加購", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqPrint 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "先用 LumiqTablet 的 ImagiMe 做出專屬書\n再選擇加購實體書", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "要怎麼取得？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "需要\nLumiqPrint 印的是用 LumiqTablet 的 ImagiMe 做出來的書", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "一定要有 LumiqTablet 嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "一本精裝書 NT$1,399\n限時免運", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "一本多少錢？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "從故事開始的學習"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "全齡陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭規劃"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭情境感測器"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "聊天陪伴"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

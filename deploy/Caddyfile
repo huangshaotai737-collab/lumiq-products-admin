@@ -1,0 +1,31 @@
+# Keep the product site's JS and CSS separate from the admin Next.js build.
+(catalog_ui) {
+	handle_path /catalog-ui/* {
+		reverse_proxy 127.0.0.1:4382 {
+			header_up -Cookie
+		}
+	}
+}
+
+products.example.com {
+	import catalog_ui
+	handle {
+		reverse_proxy 127.0.0.1:4382 {
+			header_up -Cookie
+			header_up -Authorization
+		}
+	}
+}
+
+admin.example.com {
+	import catalog_ui
+	@preview path /zh-hant/products /zh-hant/products/* /en/products /en/products/* /ja/products /ja/products/* /assets/* /product-assets/* /icon.svg
+	handle @preview {
+		reverse_proxy 127.0.0.1:4382
+	}
+	handle {
+		reverse_proxy 127.0.0.1:4250 {
+			header_up X-Real-IP {remote_host}
+		}
+	}
+}

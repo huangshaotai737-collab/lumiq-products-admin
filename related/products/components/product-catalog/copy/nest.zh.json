@@ -1,0 +1,328 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOrb"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ORB-G01", "variant": "mainImage4", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-G01】建議放：產品主視覺——LumiqOrb 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現全家行事曆畫面。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqOrb"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G01", "index": 0, "label": "Image 1", "variant": "thumbnail5", "text": "ORB-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "ORB-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "ORB-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "ORB-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOrb", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 家庭規劃"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "全家的看板中心\n把大家聚在一起"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "建議售價 NT$8,990"},
+          {"kind": "release", "tag": "span", "text": "15.6 吋螢幕\n尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "顏色: 白色"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "白色", "children": [
+              {"kind": "swatch", "tag": "span"},
+              {"kind": "variantName", "tag": "span", "text": "白色"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "原木色", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "原木色"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "深色胡桃木", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "深色胡桃木"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "午夜黑", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "午夜黑"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "全家的看板中心\n把大家聚在一起"},
+    {"kind": "lead", "tag": "p", "text": "像軌道一樣\n每個人的一天\n都會繞回同一個地方"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "ORB-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOrb"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B01", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B01】LumiqOrb 擺在客廳餐桌上，螢幕顯示全家行事曆，旁邊有 Google 與 Outlook 同步的圖示。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "家庭行事曆"},
+          {"kind": "featureDesc", "tag": "p", "text": "全家共用一份行事曆\n支援 Google 與 Outlook 行事曆\n接下來有什麼事\n大家一眼就看到"}
+        ]}
+      ]}
+    ]},
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "AI 掃描與食譜"},
+        {"kind": "storyText", "tag": "p", "text": "掃描冰箱裡的食材\n讓 AI 幫你決定\n再開煮\n今晚的菜色\n就用家裡現有的食材來想"}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02a", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02a】建議放（掃描）：打開冰箱，LumiqOrb 掃描番茄、雞蛋、青椒等食材。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "掃描  →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02b", "variant": "stage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02b】建議放（決定）：LumiqOrb 螢幕上跳出 AI 推薦的食譜卡：番茄炒蛋。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "決定  →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02c", "variant": "stage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B02c】建議放（開煮）：全家一起在廚房煮番茄炒蛋，LumiqOrb 立在流理台顯示步驟。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "開煮"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B03", "variant": "illustration5", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B03】孩子完成「倒垃圾」，LumiqOrb 螢幕出現星星獎勵，BOBO 在旁邊拍手。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "家事與獎勵"},
+          {"kind": "featureDesc", "tag": "p", "text": "全家一起分擔家事\n完成了還有獎勵\n互相加油打氣"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B04", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-B04】LumiqOrb 放在客廳櫃子上輪播全家福與孩子的畫作，一張遠方家人傳來的新照片剛跳出來。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "家庭相框"},
+          {"kind": "featureDesc", "tag": "p", "text": "喜歡的照片\n隨時都看得到\n不在家的親人\n也能把照片傳回來打招呼\n直接出現在家裡的螢幕上"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "全家一起決定"},
+        {"kind": "pairingTitle", "tag": "span", "text": "每天的生活訊號\n讓全家規劃餐點和作息更貼近實際狀況"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "ORB-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ORB-S01】建議放：LumiqBand 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqBand"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "搭配使用"},
+        {"kind": "learn", "tag": "button", "to": "band", "variant": "learn2", "text": "LumiqBand"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "螢幕"},
+        {"kind": "definition", "tag": "span", "text": "15.6\", 1920 × 1080"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "尺寸"},
+        {"kind": "definition", "tag": "span", "text": "395.2 × 244.7 × 23.4 mm"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "重量"},
+        {"kind": "definition", "tag": "span", "text": "1,268 g"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "顏色"},
+        {"kind": "definition", "tag": "span", "text": "白色、原木色、深色胡桃木、午夜黑"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "行事曆"},
+        {"kind": "definition", "tag": "span", "text": "Google, Outlook"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "搭配產品"},
+        {"kind": "definition", "tag": "span", "text": "LumiqBand"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "鏡頭"},
+        {"kind": "definition", "tag": "span", "text": "無內建鏡頭"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "擺放位置"},
+        {"kind": "definition", "tag": "span", "text": "廚房檯面或客廳"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "整合於 LUMIQ STUDIO App"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "全家的看板中心：一個 15.6 吋的共用螢幕\n把行事曆、餐點、家事和照片放在一起", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqOrb 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "從冰箱食材到 AI\n再到一頓家人的飯\n幫你用現有的食材決定要煮什麼", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AI 餐點規劃怎麼運作？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "沒有\nLumiqOrb 沒有內建鏡頭", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "有鏡頭嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "Free 方案各 5 次\nPro 方案不限次數", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AI 掃描和食譜可以用幾次？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "這是 Pro 方案的功能", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AI 圖片動畫是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "還沒開賣\n預計 2027 年上市\n建議售價 NT$8,990\n到頁面最下方訂閱\n上市就通知你", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "現在買得到嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "從故事開始的學習"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "全齡陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭情境感測器"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "聊天陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "珍藏繪本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

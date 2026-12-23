@@ -1,0 +1,96 @@
+[
+  {"kind": "accessoryHero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "variant": "crumbs2", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "accessories", "tag": "button", "to": "friends", "text": "LUMIQ Friends 配件"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LUMIQ 情緒卡"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ACC-04-G01", "variant": "mainImage11", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【ACC-04-G01】建議放：產品主視覺——LUMIQ 情緒卡。52 張情緒卡攤開，卡面有 LUMI 開心、難過等表情，並附注音。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位 · LUMIQ 情緒卡"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-04-G01", "index": 0, "label": "Image 1", "variant": "thumbnail12", "text": "ACC-04-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-04-G02", "index": 1, "label": "Image 2", "variant": "thumbnail9", "text": "ACC-04-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-04-G03", "index": 2, "label": "Image 3", "variant": "thumbnail10", "text": "ACC-04-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ACC-04-G04", "index": 3, "label": "Image 4", "variant": "thumbnail11", "text": "ACC-04-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "variant": "name2", "text": "LUMIQ 情緒卡", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · "}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "52 張情緒卡，陪孩子認識心情、說出感受。附教育部標準注音。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "價格：TBC"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣。 預計 2027 年上市"}
+        ]},
+        {"kind": "facts", "tag": "div", "children": [
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "張數"},
+            {"kind": "value", "tag": "span", "text": "52"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "注音"},
+            {"kind": "value", "tag": "span", "text": "附注音"}
+          ]},
+          {"kind": "fact", "tag": "div", "children": [
+            {"kind": "key", "tag": "span", "text": "搭配"},
+            {"kind": "value", "tag": "span", "text": "LUMIQ Friends"}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "accessoryFeatures", "tag": "section", "children": [
+    {"kind": "accessoryRow", "tag": "div", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-04-C01", "variant": "accessoryImage4", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-04-C01】圖片佔位 · LUMIQ 情緒卡 1：孩子抽到一張 LUMI 難過的情緒卡，爸媽蹲下來聊聊。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "說出心情"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "52 張情緒卡，陪孩子認識自己的心情，把感受說出來。"}
+      ]}
+    ]},
+    {"kind": "accessoryRow", "tag": "div", "variant": "accessoryRow2", "children": [
+      {"kind": "accessoryImage", "tag": "div", "media": "ACC-04-C02", "children": [
+        {"kind": "accessoryBrief", "tag": "span", "text": "【ACC-04-C02】圖片佔位 · LUMIQ 情緒卡 2：情緒卡上的注音特寫，小朋友自己念出心情。"}
+      ]},
+      {"kind": "accessoryText", "tag": "div", "children": [
+        {"kind": "accessoryTitle", "tag": "h2", "text": "一起聊一聊"},
+        {"kind": "accessoryDesc", "tag": "p", "text": "抽一張卡，一起聊聊。卡片附注音，小朋友也能自己讀。"}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

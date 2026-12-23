@@ -1,0 +1,2801 @@
+{
+  "asset_012d3bf8af92d486": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/evening.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_037b5083d4367575": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260918-clean/prelaunch-flow-clean.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_05056f38e42fe55d": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-oak-front.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_05a64ae32028cee9": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/hero-unified.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_0c270be51d793f7b": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260918-clean/media-flow-clean.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_0d34c384acd4d56d": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/media.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_137d79f5442fc11a": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/original-20260915/tablet-hero-original-transparent.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_1469a0e144ef7e2a": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/welcome-home.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_210077b6875ebb01"
+    ],
+    "complex": false,
+    "width": 608,
+    "height": 1080,
+    "codec": "h264",
+    "duration": null,
+    "alpha": false,
+    "frameRate": 30
+  },
+  "asset_1adb9be602d046aa": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260918-clean/faq-flow-clean.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_1b417ae97c567ba5": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/films.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_1bc081eeeeb864c8": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-black-angle.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_1ea544f965add638": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/06-final.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_20f8d29a9929cb10": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/original-20260915/tablet-three-quarter-transparent.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_210077b6875ebb01": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/welcome-home.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_1469a0e144ef7e2a"
+    ],
+    "complex": false,
+    "width": 1280,
+    "height": 720
+  },
+  "asset_2339b5208d7612f7": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-interactive/go.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_27170c74f4cc762f": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/generated/tablet-reading-lifestyle-v2.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_27bcf70b57b916d5": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/generated/tablet-passive-new-scene-20261026.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_28eedc556a91dfad": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/generated-set-02/flow-03-open-loop.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_307c3363537a5723": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/family.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_31eae4e275048ff0": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/about.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_35f542ee3b3d9473": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/join.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_38c045ee1dd24e31": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/ola-go-ui.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_3a001e1c42f920d1": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/terms.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_3a0fc68ee0629037": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/character-20261012/poster-clean.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_a6510e681604d2f9",
+      "asset_6f36183e6da5cc73",
+      "asset_57246e2797dd7da7"
+    ],
+    "complex": false,
+    "readOnlyReason": "透明人物需要同步驗證 WebM、Safari MOV 與封面；MOV 不在本期新上傳支持範圍。",
+    "width": 1920,
+    "height": 1080
+  },
+  "asset_3f0e57544d2610e7": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/story/lumiq-brand-film.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_c5465b6816a75f09"
+    ],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "duration": null,
+    "alpha": false,
+    "frameRate": 30
+  },
+  "asset_44501cb29fc98694": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-rooms-20260907/room-full-4k.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_446a063b14b8e927": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/family.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_463d87f421f7cde4": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/experiences.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_49ad6a11223b37c8": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-products-20260907/nest15-angle-confirmed.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_4e5db752a9e31771": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-senior-reminder-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_4efa9ac1966010ad": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/nest-detail/generated/nest-family-kitchen-v2.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_4f5fb66ba7dc95fe": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/generated/tablet-family-new-scene-20261026.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_50409433ee3449d3": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/story.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_51f05a7e73f89c59": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/generated-set-02/flow-01-low-arc.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_57246e2797dd7da7": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/character-20261012/settled-clean.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_a6510e681604d2f9",
+      "asset_6f36183e6da5cc73",
+      "asset_3a0fc68ee0629037"
+    ],
+    "complex": false,
+    "readOnlyReason": "透明人物需要同步驗證 WebM、Safari MOV 與封面；MOV 不在本期新上傳支持範圍。",
+    "width": 1920,
+    "height": 1080
+  },
+  "asset_5a52d37e181fb252": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/01-hero.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_5b7b23f94b475d0e": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-products-refined-20260907/tablet-pair.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_5ba0e1d8163c62a4": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/products.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_8335171d62b1df69"
+    ],
+    "complex": false,
+    "width": 1672,
+    "height": 941
+  },
+  "asset_5fa455671b41fc69": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/lumiq-tablet.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_6091ade8c5c35bfa": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260918-clean/story-flow-clean.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_63bf91c7eb93c17a": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-bedtime-story-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_6f36183e6da5cc73": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/character-20261012/ola-girl-clean-alpha-safari.mov",
+    "mimes": [],
+    "companions": [
+      "asset_a6510e681604d2f9",
+      "asset_3a0fc68ee0629037",
+      "asset_57246e2797dd7da7"
+    ],
+    "complex": true,
+    "width": 1920,
+    "height": 1080,
+    "codec": "hevc",
+    "duration": 8,
+    "alpha": true,
+    "readOnlyReason": "透明人物需要同步驗證 WebM、Safari MOV 與封面；MOV 不在本期新上傳支持範圍。",
+    "frameRate": 24
+  },
+  "asset_700321a1b9f4533b": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/print-detail/consistent-20260907/reading.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_7145d3296daddfe8": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/safety.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_723302ce05f7b130": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/ola-hero-front.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_7334168c1851117c": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/lumiq-print.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_74cd3fba98989129": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/experiences.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_76a5de3f207ca5bb": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/home-video/ola-scroll-v16-start-20260909.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_a4b2063e90484449",
+      "asset_d11e4e878cf13138"
+    ],
+    "complex": false,
+    "width": 2560,
+    "height": 1440
+  },
+  "asset_8335171d62b1df69": {
+    "kind": "video",
+    "profile": "background",
+    "legacyUrl": "/assets/background-variants-20260911/version-5-tail-wave-20260914.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_5ba0e1d8163c62a4"
+    ],
+    "complex": true,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "duration": 30,
+    "alpha": false,
+    "frameRate": 24
+  },
+  "asset_88efe500e5b410d0": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-go-schoolbag-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_8cca076b45bb13bb": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/brand/lumiq-logo-white-transparent-v2.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_8d201377bedb6b6b": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/tablet-detail/five-ways/imagime-v1.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_90f01db04a2a0b59": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-premium-20260907/nest-halo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_91d55b429b76df2a": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-go-return-home-v3.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_9a83c769ddc9caef": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/join.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_9b7205387e1ed4d0": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-safety-20261002/story-world-family.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_9be4a1247ceac726": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/ola-detail/original-20260915/ola-high-angle-crop.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_9facedc76c2b867d": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260918-clean/plans-flow-clean.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_a13cd8b7515ae501": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/products/lumiq-print.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_a3dc98ea847871b2": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/02-story.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_a4b2063e90484449": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/home-video/compat-20261008/ola-scroll-v16-scrub.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_76a5de3f207ca5bb",
+      "asset_d11e4e878cf13138"
+    ],
+    "complex": true,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "duration": 6.583333,
+    "alpha": false,
+    "frameRate": 24
+  },
+  "asset_a6510e681604d2f9": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/character-20261012/ola-girl-clean-alpha.webm",
+    "mimes": [
+      "video/webm"
+    ],
+    "companions": [
+      "asset_6f36183e6da5cc73",
+      "asset_3a0fc68ee0629037",
+      "asset_57246e2797dd7da7"
+    ],
+    "complex": true,
+    "width": 1920,
+    "height": 1080,
+    "codec": "vp9",
+    "duration": 8,
+    "alpha": true,
+    "readOnlyReason": "透明人物需要同步驗證 WebM、Safari MOV 與封面；MOV 不在本期新上傳支持範圍。",
+    "frameRate": 24
+  },
+  "asset_a795af9e87d42422": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/plans.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_a96a7ca7a3fe65e6": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-products-refined-20260907/ola-original-transparent.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_ac2e8eaae020fece": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/worlds-together.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_bb5f211d5118c121"
+    ],
+    "complex": false,
+    "width": 1280,
+    "height": 720
+  },
+  "asset_af1c0c15cef911c4": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-products-refined-20260907/ola-repaired.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_afd527c3bb80dc38": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/everyday-companion.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_ba9780f819f2e375"
+    ],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "duration": null,
+    "alpha": false,
+    "frameRate": 30
+  },
+  "asset_b0fc987be9c43a11": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-interactive/pearl-light.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_b1921d50c6c01ab2": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-premium-20260907/tablet-halo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_b35289613f6367dc": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-premium-20260907/print-halo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_b5a5817b8372b323": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/03-scenes.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b5b00f7a4189cbc0": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-family-kitchen-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b6773280778a1b03": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/tablet-parent-controls-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b7165aed3c49a200": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/films.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_b81e23fdca833486": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/products/lumiq-ola-go.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b950c7cb7c70aa2d": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/products/lumiq-ola-tablet-hero.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_b96382e3faaa5375": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/print-detail/consistent-20260907/craft.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ba68d35d82376950": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-anchored-2026-09-07/join-crystal.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_ba9780f819f2e375": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/everyday-companion.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_afd527c3bb80dc38"
+    ],
+    "complex": false,
+    "width": 1280,
+    "height": 720
+  },
+  "asset_bb5f211d5118c121": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/films-20260908/worlds-together.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_ac2e8eaae020fece"
+    ],
+    "complex": false,
+    "width": 2560,
+    "height": 1440,
+    "codec": "h264",
+    "duration": null,
+    "alpha": false,
+    "frameRate": 30
+  },
+  "asset_bf09508e13bc01da": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/print-detail/consistent-20260907/pages.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_c5465b6816a75f09": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/lumiq-story-family-v3.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_3f0e57544d2610e7"
+    ],
+    "complex": false,
+    "width": 3840,
+    "height": 2160
+  },
+  "asset_c90fbe22d7d3cb65": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/05-strengths.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ceeef07a274fb86e": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/morning.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_cf10ad0a75bcb248": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-walnut-front.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_cfab6960e3e4fad9": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-premium-20260907/ola-halo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_d11e4e878cf13138": {
+    "kind": "image",
+    "profile": "film",
+    "legacyUrl": "/assets/home-video/ola-scroll-v16-end-20260909.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_a4b2063e90484449",
+      "asset_76a5de3f207ca5bb"
+    ],
+    "complex": false,
+    "width": 2560,
+    "height": 1440
+  },
+  "asset_d1ad8dd5bdfbf760": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/mobile-backgrounds-20260914/products.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_d2d12ceec8d371d0": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/cookies.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_d4055fda93896dd6": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/ola-go-detail/original-20260915/ola-go-three-quarter.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d44e0814abbebfad": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/print-detail/consistent-20260907/gift.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d5fbac1e9755dc9c": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/nest-detail/generated/nest-routine-closeup-v2.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d6c99816cec8aded": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/chapter-backgrounds-20260910/safety.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_d7ecc19f147a2202": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-interactive/print.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_d91f09496c0e79ea": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/contact.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_da896ce0780cca53": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/ola-detail/backgrounds-20260915/04-features.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_db2b43c552f5a337": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/ola-go-bedside-journal-v3.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_de6d7af49ce01a95": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/faq.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_e036cbcfe52d5970": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/brand/lumiq-logo-transparent-dark.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_e589e6544320d14c": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/products.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_e70d871db07c298c": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/western-scenes-20260908/afternoon.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_e72d00b15369d5bc": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/lumiq-ola-go.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_e952cecf44ce1cc1": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/generated-set-02/flow-02-diagonal-convergence.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_ec014a3fa141a91f": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/prelaunch.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_edd9b6feea2c227d": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/home-premium-20260907/ola-go-halo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_ee4b8b73451d2ca7": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-oak-angle.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_eeb12b0a16838df4": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-walnut-angle.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ef1229bce355c0a5": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/ola-go-detail/generated/ola-go-weather-walk-v2.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_f5b8b5725dbebcd8": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-black-front.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_faca783fe64e017d": {
+    "kind": "image",
+    "profile": "background",
+    "legacyUrl": "/assets/subpage-backgrounds-20260915/child-safety.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false
+  },
+  "asset_fc719b255cde1427": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/web/nest15-rear.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_dc26b27fe3117728": {
+    "kind": "image",
+    "profile": "asset_dc26b27fe3117728",
+    "legacyUrl": "/assets/orb-ui-20261102/cook.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_f7e2ba338d31371b": {
+    "kind": "image",
+    "profile": "asset_f7e2ba338d31371b",
+    "legacyUrl": "/assets/orb-ui-20261102/recipe.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_9ccabb9a31b94ad2": {
+    "kind": "image",
+    "profile": "asset_9ccabb9a31b94ad2",
+    "legacyUrl": "/assets/orb-ui-20261102/calendar.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_a9189b139b2ce05e": {
+    "kind": "image",
+    "profile": "asset_a9189b139b2ce05e",
+    "legacyUrl": "/assets/orb-ui-20261102/tasks.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_3dbef3e285441f46": {
+    "kind": "image",
+    "profile": "asset_3dbef3e285441f46",
+    "legacyUrl": "/assets/orb-ui-20261102/rewards.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_dd25b70a62c78f12": {
+    "kind": "image",
+    "profile": "asset_dd25b70a62c78f12",
+    "legacyUrl": "/assets/orb-ui-20261102/gallery.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1920,
+    "height": 1080,
+    "flexible": true
+  },
+  "asset_017e7987ef331c24": {
+    "kind": "image",
+    "profile": "asset_017e7987ef331c24",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-home.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_92fd3c30968cbc37": {
+    "kind": "image",
+    "profile": "asset_92fd3c30968cbc37",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-outdoor.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_5f21bf6c2f500259": {
+    "kind": "image",
+    "profile": "asset_5f21bf6c2f500259",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-journal.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_4c6856b30cf730cb": {
+    "kind": "image",
+    "profile": "asset_4c6856b30cf730cb",
+    "legacyUrl": "/assets/product-scenes-20261103/orb-overview.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_9a32e01b568635af": {
+    "kind": "image",
+    "profile": "asset_9a32e01b568635af",
+    "legacyUrl": "/assets/product-scenes-20261103/orb-calendar.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_e58490c8060a2b33": {
+    "kind": "image",
+    "profile": "asset_e58490c8060a2b33",
+    "legacyUrl": "/assets/product-scenes-20261103/orb-chores.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_94e4cb094cba33cf": {
+    "kind": "image",
+    "profile": "asset_94e4cb094cba33cf",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-weather.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_65fa43c857e9ac70": {
+    "kind": "image",
+    "profile": "asset_65fa43c857e9ac70",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-connected.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_48753baeb1fb59c1": {
+    "kind": "image",
+    "profile": "asset_48753baeb1fb59c1",
+    "legacyUrl": "/assets/product-scenes-20261103/olago-avatar.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_036ff7d78dd5ef35": {
+    "kind": "image",
+    "profile": "asset_036ff7d78dd5ef35",
+    "legacyUrl": "/assets/product-scenes-20261103/tablet-growth.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_60e4bc7ccaae7717": {
+    "kind": "image",
+    "profile": "asset_60e4bc7ccaae7717",
+    "legacyUrl": "/assets/product-scenes-20261103/tablet-stages.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1448,
+    "height": 1086,
+    "flexible": true
+  },
+  "asset_7f3006d2b59646e4": {
+    "kind": "video",
+    "profile": "film",
+    "legacyUrl": "/assets/story/review-20261205/brand-film.mp4",
+    "mimes": [
+      "video/mp4"
+    ],
+    "companions": [
+      "asset_20b2ef3c8c8e8f76"
+    ],
+    "complex": false,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "duration": null,
+    "alpha": false,
+    "frameRate": 25
+  },
+  "asset_20b2ef3c8c8e8f76": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/story/review-20261205/brand-film-poster.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [
+      "asset_7f3006d2b59646e4"
+    ],
+    "complex": false,
+    "width": 1280,
+    "height": 720
+  },
+  "asset_4e4f560cd6d688c9": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/lumi.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 425,
+    "height": 313,
+    "flexible": true
+  },
+  "asset_39f25a5448ddf332": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/nini.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 441,
+    "height": 318,
+    "flexible": true
+  },
+  "asset_4d61fd09bdddf461": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/nana.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 425,
+    "height": 275,
+    "flexible": true
+  },
+  "asset_56d0c629dda0ca58": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/kabi.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 441,
+    "height": 275,
+    "flexible": true
+  },
+  "asset_fddc63767cb96f05": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/brave.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 425,
+    "height": 250,
+    "flexible": true
+  },
+  "asset_72ac882089c17930": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/bobo.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 441,
+    "height": 250,
+    "flexible": true
+  },
+  "asset_a77327ac26c53644": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/world.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1672,
+    "height": 941,
+    "flexible": true
+  },
+  "asset_764fa06a2b8a0b61": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/feed.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_9c8bf962b5820dd6": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/home.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_dc74de51f93e7c9c": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/ball.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_c5a9722885a0dab1": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/bubble.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_37cb8adaa666e61b": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/hide-found.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_925ea39d1e6b85eb": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/decorate.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_4f2c1ba182903796": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/hide.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 784,
+    "height": 1536,
+    "flexible": true
+  },
+  "asset_52be106302fc9ab4": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/friends-product.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 1056,
+    "height": 1101
+  },
+  "asset_ae08e0897f0650ee": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/companions-20261205/six-friends.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 411,
+    "height": 276
+  },
+  "asset_e4920e7576b9422a": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/zh-hant-learn.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 250,
+    "height": 185
+  },
+  "asset_2b380b00604b28a0": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/zh-hant-connect.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 242,
+    "height": 185
+  },
+  "asset_9f1fc7e226616b34": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/zh-hant-care.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 242,
+    "height": 185
+  },
+  "asset_d9a7f0a96b417136": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/en-learn.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 252,
+    "height": 202
+  },
+  "asset_7fb02b53eec25a0f": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/en-connect.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 251,
+    "height": 202
+  },
+  "asset_91286ae3f192e3b0": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/en-care.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 251,
+    "height": 202
+  },
+  "asset_8fb48def13c748f1": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/ja-learn.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 236,
+    "height": 184
+  },
+  "asset_b61f8af3b7d34200": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/ja-connect.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 239,
+    "height": 184
+  },
+  "asset_8ff5c367534eb9b6": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/home-collection-20261207/ja-care.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 231,
+    "height": 184
+  },
+  "asset_97a2d64f0d455ec5": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/ola-detail/character-composite-20261202/character-gold.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 300,
+    "height": 400,
+    "flexible": true
+  },
+  "asset_1f66db15b93c020d": {
+    "kind": "image",
+    "profile": "public-content",
+    "legacyUrl": "/assets/ola-detail/character-composite-20261202/character-blue.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "width": 300,
+    "height": 400,
+    "flexible": true
+  },
+  "asset_4f2cebcc959a5abf": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/orb-detail/recipe-video-20261201/recipe-ui-1080p.mp4",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_4533ddc8b3d50254": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/orb-detail/calendar-video-20261201/calendar-alpha-1080p.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_9c257fffc0ee83c8": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/videos-720p-20261201/sos-gold-codewaves-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_5723108ad6847863": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/videos-720p-20261201/voice-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_232188be390891f6": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/transfer-video-20261208/ola-to-go-transfer-4s-v4.mp4",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ffdf5cbbf1ff2d17": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/reading-design-20261202/tablet-turn-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_1844abe25ab45c7a": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/videos-20261201/imagime-story-r3-720p.mp4",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_40dd913d078f8fdd": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/videos-20261201/hardcover-close-center-r2-720p.mp4",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_1ebf7d5ab4ccf2f2": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-detail/projection-video-20261126/projection-final-1080-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_9a5f024165d69f37": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-detail/character-composite-20261202/character-rotation.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_11227fb5e2912161": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/videos-20261201/classic-stories-720p-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_0e98cd78902c1773": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/videos-20261201/imagime-720p.mp4",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_52c509a8ad882315": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/videos-720p-20261201/weather-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_34b3aede365d9e46": {
+    "kind": "video",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/videos-720p-20261201/dock-front-flash-transparent.webm",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_e650abfb45f37a0f": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/specifications-20261201/book-angle-reference.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b5d6d64a6cf27b95": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/branching-20261201/forest-tablet.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_3769f79088f4f0ea": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-go-detail/cutout-20261202/ola-and-go-transparent.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_bfb51a155fbe2ed5": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-detail/generated/ola-hero-b-original-cutout-20261119.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ad6490416e31357e": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-detail/lighting-20261126/conversation-front-bright.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_621edc0e53bebe35": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-scenes-20261126/conversation-neutral.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ad66132108f14efa": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/adfree-20261201/side-reading.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_68344d78888c38d9": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/orb-detail/photo-frame-ui-20261208/family-1.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_b8406137f822bd54": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/orb-detail/photo-frame-ui-20261208/family-2.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_c00c514fed7261bc": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/orb-detail/photo-frame-ui-20261208/family-3.jpg",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_04c9fb6a10155543": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/tablet-detail/generated/tablet-active-story-time-back-muted-20261001.png",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_341ef7b702c55829": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-scenes-20261124/family-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_62e4def76bb22b68": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-scenes-20261124/conversation-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d43acc9c69990a25": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-scenes-20261124/work-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_0254cba4e56b1334": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/ola-scenes-20261124/reading-v2.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d5013e20783f6a2b": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/scenes-wide-20261201/solo-reading.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_756634a1be11f056": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/scenes-wide-20261201/bookshelf.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_d45bfe2a37d1e2e5": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/scenes-wide-20261201/table-reading.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  },
+  "asset_ce9bab045edb28f5": {
+    "kind": "image",
+    "profile": "product-media",
+    "legacyUrl": "/assets/print-detail/scenes-wide-20261201/tablet-book.webp",
+    "mimes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "companions": [],
+    "complex": false,
+    "flexible": true
+  }
+}

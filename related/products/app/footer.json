@@ -1,0 +1,62 @@
+{
+  "ja": {
+    "description": "想像力と学びを育み、家族をもっと近づける、未来志向の AI デバイス。新しい創造の世界へ。",
+    "company": [
+      "私たちについて",
+      "ブランドストーリー",
+      "お問い合わせ"
+    ],
+    "legal": [
+      "プライバシーポリシー",
+      "利用規約",
+      "Cookie ポリシー",
+      "子どもの安全"
+    ],
+    "social": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "YouTube"
+    ]
+  },
+  "zh-hant": {
+    "description": "為未來而生的 AI 裝置，啟發想像、陪伴學習，讓家人更靠近，帶領創意抵達新的高度。",
+    "company": [
+      "關於我們",
+      "品牌故事",
+      "聯絡我們"
+    ],
+    "legal": [
+      "隱私權政策",
+      "服務條款",
+      "Cookie 政策",
+      "兒童安全"
+    ],
+    "social": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "YouTube"
+    ]
+  },
+  "en": {
+    "description": "Future-ready AI devices that inspire, educate, and bring families closer — taking imagination to new heights.",
+    "company": [
+      "About Us",
+      "Brand Story",
+      "Contact"
+    ],
+    "legal": [
+      "Privacy Policy",
+      "Terms of Service",
+      "Cookie Policy",
+      "Child Safety"
+    ],
+    "social": [
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "YouTube"
+    ]
+  }
+}

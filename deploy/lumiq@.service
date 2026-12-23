@@ -1,0 +1,21 @@
+[Unit]
+Description=LUMIQ %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lumiq
+Group=lumiq
+WorkingDirectory=/srv/lumiq/current/related/%i
+Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1
+EnvironmentFile=/etc/lumiq/%i.env
+ExecStart=/usr/bin/env node node_modules/next/dist/bin/next start -H 127.0.0.1 -p ${PORT}
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

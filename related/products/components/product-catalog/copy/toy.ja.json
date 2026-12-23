@@ -1,0 +1,296 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "製品一覧"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqToy"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "TOY-G01", "variant": "mainImage6", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "TOY-G01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "製品イメージ"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G01", "index": 0, "label": "画像 1", "variant": "thumbnail7", "text": "TOY-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G02", "index": 1, "label": "画像 2", "variant": "thumbnail2", "text": "TOY-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G03", "index": 2, "label": "画像 3", "variant": "thumbnail3", "text": "TOY-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "TOY-G04", "index": 3, "label": "画像 4", "variant": "thumbnail4", "text": "TOY-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "近日発売"},
+        {"kind": "name", "tag": "h1", "text": "LumiqToy", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · おしゃべりの友だち"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "LUMIQ Friendsの仲間たちが、おしゃべりできるぬいぐるみに。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "希望小売価格 NT$1,590"},
+          {"kind": "release", "tag": "span", "text": "発売前・2027年発売予定"}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "キャラクター：LUMI"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "LUMI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch3"},
+              {"kind": "variantName", "tag": "span", "text": "LUMI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "NINI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch4"},
+              {"kind": "variantName", "tag": "span", "text": "NINI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "NANA", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch5"},
+              {"kind": "variantName", "tag": "span", "text": "NANA"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "KABI", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch6"},
+              {"kind": "variantName", "tag": "span", "text": "KABI"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 4, "label": "BRAVE", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch7"},
+              {"kind": "variantName", "tag": "span", "text": "BRAVE"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 5, "label": "BOBO", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch8"},
+              {"kind": "variantName", "tag": "span", "text": "BOBO"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "数量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "カートに入れる"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "おしゃべりする、ふわふわの友だち"},
+    {"kind": "lead", "tag": "p", "text": "LUMIQ Friendsの仲間たちが、あなたとお話しできるぬいぐるみになりました。"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "TOY-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqToy"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B01", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TOY-B01 · 製品イメージ"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "6人の中から、お気に入りを"},
+          {"kind": "featureDesc", "tag": "p", "text": "LumiqToyは、LUMIQ Friendsのぬいぐるみ。姿の違う6人の中から、お気に入りを選べます。どの子もお話しが大好きです。"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TOY-B02", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "TOY-B02 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "話しかけると、返事がかえってくる"},
+          {"kind": "featureDesc", "tag": "p", "text": "話したいときはいつでも。LumiqToyが耳を傾け、あなたの言葉に応えます。"},
+          {"kind": "note", "tag": "p", "text": "LumiqToyにはインターネット接続が必要です。オフラインでは、一部の定型フレーズのみ利用できます。"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "遊び方を選ぶ"},
+          {"kind": "cardDesc", "tag": "p", "text": "LUMIQ STUDIOアプリで、話し方や遊び方を設定できます。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B03", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "TOY-B03 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "声を選ぶ"},
+          {"kind": "cardDesc", "tag": "p", "text": "LUMIQ STUDIOアプリで、お気に入りの声を選べます。"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TOY-B04", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "TOY-B04 · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "おしゃべりできる友だち"},
+        {"kind": "pairingTitle", "tag": "span", "text": "おしゃべりも遊びも、\nふわふわの友だちと一緒に。"}
+      ]},
+      {"kind": "pairingAside", "tag": "div"}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "specTitle", "tag": "h2", "text": "製品仕様"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "対象年齢"},
+        {"kind": "definition", "tag": "span", "text": "3歳以上"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "キャラクター"},
+        {"kind": "definition", "tag": "span", "text": "6人のLUMIQ Friends"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "操作・交流"},
+        {"kind": "definition", "tag": "span", "text": "会話・聞き取り"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "LUMIQ STUDIOアプリでモードと声を設定"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "接続"},
+        {"kind": "definition", "tag": "span", "text": "インターネット接続が必要。オフライン時は一部の定型フレーズのみ"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "発売時期"},
+        {"kind": "definition", "tag": "span", "text": "2027年予定"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqToy"},
+    {"kind": "faqTitle", "tag": "h2", "text": "よくあるご質問"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "3歳以上が対象です。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "何歳から使えますか？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "LUMIQ Friendsの仲間とおしゃべりできるぬいぐるみです。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqToyとは何ですか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "姿の異なる6人のLUMIQ Friendsから選べます。どの子ともお話しできます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "どのキャラクターを選べますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "はい。オフラインでは一部の定型フレーズだけを利用できます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "インターネット接続は必要ですか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "スマートフォンのLUMIQ STUDIOアプリで、モードや声を選べます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "モードや声はどう設定しますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "購入後にアカウントを紐づけると、初回に限り60分の会話を楽しめます。使い切ったあとは、10 Qコインで50回分の会話を追加できます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "どれくらい会話できますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "現在は発売前です。2027年発売予定です。希望小売価格はNT$1,590です。ページ下部からご登録いただくと、発売時にお知らせします。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "もう購入できますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "ほかにご質問がありますか？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "ほかのLUMIQ製品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "物語から始まる学び"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "あらゆる世代のパートナー"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "お出かけの相棒"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家族の予定管理"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家族の生活リズムセンサー"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "思い出の絵本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新製品の発売情報を\nいち早くお届け"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "メールアドレス"},
+        {"kind": "email", "tag": "input", "placeholder": "メールアドレス"},
+        {"kind": "join", "tag": "button", "text": "発売のお知らせを受け取る"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "発売情報のみをお送りします。\n配信はいつでも解除できます。"}
+    ]}
+  ]}
+]

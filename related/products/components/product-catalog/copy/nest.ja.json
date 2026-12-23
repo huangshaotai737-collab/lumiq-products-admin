@@ -1,0 +1,328 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "製品一覧"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqOrb"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "ORB-G01", "variant": "mainImage4", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-G01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "製品イメージ"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G01", "index": 0, "label": "画像 1", "variant": "thumbnail5", "text": "ORB-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G02", "index": 1, "label": "画像 2", "variant": "thumbnail2", "text": "ORB-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G03", "index": 2, "label": "画像 3", "variant": "thumbnail3", "text": "ORB-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "ORB-G04", "index": 3, "label": "画像 4", "variant": "thumbnail4", "text": "ORB-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "近日発売"},
+        {"kind": "name", "tag": "h1", "text": "LumiqOrb", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 家族の予定管理"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "家族の毎日がひとつに集まる\nみんなの掲示板。"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "希望小売価格 NT$8,990"},
+          {"kind": "release", "tag": "span", "text": "15.6インチディスプレイ\n発売前・2027年発売予定"}
+        ]},
+        {"kind": "variants", "tag": "div", "children": [
+          {"kind": "variantLabel", "tag": "span", "text": "カラー：ホワイト"},
+          {"kind": "swatches", "tag": "div", "children": [
+            {"kind": "variant", "tag": "button", "index": 0, "label": "ホワイト", "children": [
+              {"kind": "swatch", "tag": "span"},
+              {"kind": "variantName", "tag": "span", "text": "ホワイト"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 1, "label": "ナチュラルウッド", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "ナチュラルウッド"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "ダークウォールナット", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "ダークウォールナット"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "ミッドナイトブラック", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "ミッドナイトブラック"}
+            ]}
+          ]}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "数量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "カートに入れる"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "title", "tag": "h2", "text": "家族の毎日がひとつに集まる\nみんなの掲示板"},
+    {"kind": "lead", "tag": "p", "text": "それぞれの一日が、軌道を描くように、\nまた同じ場所へと帰ってきます。"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "ORB-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOrb"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B01", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "家族のカレンダー"},
+          {"kind": "featureDesc", "tag": "p", "text": "家族みんなでひとつのカレンダーを共有。GoogleとOutlookのカレンダーに対応し、次の予定がひと目でわかります。"}
+        ]}
+      ]}
+    ]},
+    {"kind": "story", "tag": "div", "effect": "rv", "children": [
+      {"kind": "storyIntro", "tag": "div", "children": [
+        {"kind": "storyTitle", "tag": "h3", "text": "AI食材スキャンとレシピ"},
+        {"kind": "storyText", "tag": "p", "text": "冷蔵庫にある食材をスキャン。AIが提案するメニューから、今夜の一品を選んで料理を始めましょう。"}
+      ]},
+      {"kind": "steps", "tag": "div", "children": [
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02a", "variant": "stage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B02a · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "食材をスキャン →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02b", "variant": "stage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B02b · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "献立を決める →"}
+        ]},
+        {"kind": "step", "tag": "div", "children": [
+          {"kind": "stage", "tag": "div", "media": "ORB-B02c", "variant": "stage5", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B02c · 製品イメージ"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "製品イメージ"}
+            ]}
+          ]},
+          {"kind": "stepTitle", "tag": "span", "text": "調理スタート"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B03", "variant": "illustration5", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B03 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "お手伝いとごほうび"},
+          {"kind": "featureDesc", "tag": "p", "text": "家事を家族で分担して、できたらごほうびを。お互いに声をかけ合うきっかけになります。"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "ORB-B04", "variant": "illustration6", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-B04 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "家族のフォトフレーム"},
+          {"kind": "featureDesc", "tag": "p", "text": "お気に入りの写真をいつでもそばに。離れて暮らす家族が送った写真も、おうちの画面に届きます。"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "家族で一緒に決める"},
+        {"kind": "pairingTitle", "tag": "span", "text": "毎日のリズムに合わせて、家族の食事や予定を考えられます。"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "ORB-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "ORB-S01 · 製品イメージ"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "製品イメージ"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "一緒に使える製品"},
+        {"kind": "learn", "tag": "button", "to": "band", "variant": "learn2", "text": "LumiqBand"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "specTitle", "tag": "h2", "text": "製品仕様"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "ディスプレイ"},
+        {"kind": "definition", "tag": "span", "text": "15.6\", 1920 × 1080"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "サイズ"},
+        {"kind": "definition", "tag": "span", "text": "395.2 × 244.7 × 23.4 mm"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "重量"},
+        {"kind": "definition", "tag": "span", "text": "1,268 g"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "カラー"},
+        {"kind": "definition", "tag": "span", "text": "ホワイト・ナチュラルウッド・ダークウォールナット・ミッドナイトブラック"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "カレンダー"},
+        {"kind": "definition", "tag": "span", "text": "Google, Outlook"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "対応製品"},
+        {"kind": "definition", "tag": "span", "text": "LumiqBand"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "カメラ"},
+        {"kind": "definition", "tag": "span", "text": "内蔵カメラなし"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "設置場所"},
+        {"kind": "definition", "tag": "span", "text": "キッチンカウンターやリビング"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "LUMIQ STUDIOアプリと連携"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "発売時期"},
+        {"kind": "definition", "tag": "span", "text": "2027年予定"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqOrb"},
+    {"kind": "faqTitle", "tag": "h2", "text": "よくあるご質問"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "家族のカレンダーや食事、家事、写真をひとつにまとめる15.6インチの共有ディスプレイです。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqOrbとは何ですか？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "冷蔵庫にある食材をもとに、AIが家族の献立を提案します。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AIによる献立作成の仕組みは？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "いいえ。LumiqOrbにはカメラを内蔵していません。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "カメラは付いていますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "Freeプランでは各5回、Proプランでは回数制限なく使えます。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AIスキャンとレシピ提案は何回使えますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "Proプランでご利用いただける機能です。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "AI画像アニメーションとは何ですか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "現在は発売前です。2027年発売予定です。希望小売価格はNT$8,990です。ページ下部からご登録いただくと、発売時にお知らせします。", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "もう購入できますか？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "ほかにご質問がありますか？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "ほかのLUMIQ製品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "tablet", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-01", "variant": "relatedImage7"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqTablet"},
+            {"kind": "relatedTag", "tag": "span", "text": "物語から始まる学び"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "あらゆる世代のパートナー"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "お出かけの相棒"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家族の生活リズムセンサー"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "おしゃべりの友だち"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "思い出の絵本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新製品の発売情報を\nいち早くお届け"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "メールアドレス"},
+        {"kind": "email", "tag": "input", "placeholder": "メールアドレス"},
+        {"kind": "join", "tag": "button", "text": "発売のお知らせを受け取る"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "発売情報のみをお送りします。\n配信はいつでも解除できます。"}
+    ]}
+  ]}
+]

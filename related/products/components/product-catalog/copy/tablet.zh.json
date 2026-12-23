@@ -1,0 +1,434 @@
+[
+  {"kind": "hero", "tag": "section", "children": [
+    {"kind": "crumbs", "tag": "div", "children": [
+      {"kind": "back", "tag": "button", "to": "", "text": "產品"},
+      {"kind": "slash", "tag": "span", "decorative": true, "text": "/"},
+      {"kind": "current", "tag": "span", "text": "LumiqTablet"}
+    ]},
+    {"kind": "split", "tag": "div", "children": [
+      {"kind": "gallery", "tag": "div", "children": [
+        {"kind": "mainImage", "tag": "div", "media": "TAB-G01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-G01】建議放：產品主視覺——LumiqTablet 單獨擺放、乾淨淺色背景、斜前方視角，螢幕／封面呈現《小紅帽》故事頁。其他角度放在下方縮圖。"},
+            {"kind": "caption", "tag": "span", "variant": "caption2", "text": "圖片佔位 · LumiqTablet"}
+          ]},
+          {"kind": "count", "tag": "span", "text": "1 / 4"}
+        ]},
+        {"kind": "thumbnails", "tag": "div", "children": [
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G01", "index": 0, "label": "Image 1", "text": "TAB-G01"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G02", "index": 1, "label": "Image 2", "variant": "thumbnail2", "text": "TAB-G02"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G03", "index": 2, "label": "Image 3", "variant": "thumbnail3", "text": "TAB-G03"},
+          {"kind": "thumbnail", "tag": "button", "media": "TAB-G04", "index": 3, "label": "Image 4", "variant": "thumbnail4", "text": "TAB-G04"}
+        ]}
+      ]},
+      {"kind": "purchase", "tag": "div", "children": [
+        {"kind": "status", "tag": "span", "text": "即將上市"},
+        {"kind": "name", "tag": "h1", "text": "LumiqTablet", "children": [
+          {"kind": "seo", "tag": "span", "effect": "sr", "text": " · 從故事開始的學習"}
+        ]},
+        {"kind": "description", "tag": "p", "variant": "description2", "text": "從故事開始學習\n孩子自己選\n家長把關"},
+        {"kind": "priceLine", "tag": "div", "children": [
+          {"kind": "price", "tag": "span", "text": "建議售價 NT$18,990"},
+          {"kind": "release", "tag": "span", "text": "尚未開賣\n預計 2027 年上市"}
+        ]},
+        {"kind": "quantity", "tag": "div", "children": [
+          {"kind": "quantityLabel", "tag": "span", "text": "數量"},
+          {"kind": "counter", "tag": "div", "children": [
+            {"kind": "minus", "tag": "button", "text": "−"},
+            {"kind": "units", "tag": "span", "text": "1"},
+            {"kind": "plus", "tag": "button", "text": "+"}
+          ]}
+        ]},
+        {"kind": "purchaseActions", "tag": "div", "children": [
+          {"kind": "add", "tag": "button", "text": "放進購物車"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "headline", "tag": "section", "effect": "rv", "children": [
+    {"kind": "kicker", "tag": "span", "text": "LumiqTablet · 從故事開始的學習"},
+    {"kind": "title", "tag": "h2", "text": "把螢幕時間變成故事時間"},
+    {"kind": "lead", "tag": "p", "text": "以故事、互動和想像力為核心的兒童 AI 學習平板"}
+  ]},
+  {"kind": "film", "tag": "section", "effect": "rv", "children": [
+    {"kind": "video", "tag": "div", "media": "TAB-V01", "effect": "rz", "children": [
+      {"kind": "play", "tag": "div", "decorative": true, "children": [
+        {"kind": "triangle", "tag": "span"}
+      ]},
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqTablet"}
+    ]}
+  ]},
+  {"kind": "chapters", "tag": "section", "children": [
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "紙感閱讀"},
+          {"kind": "cardDesc", "tag": "p", "text": "類紙質感的保護貼\n讓螢幕有紙張的觸感\n讀起來舒服又專心"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B01", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B01】橘色 LumiqTablet 螢幕特寫，貼著紙感保護貼，畫面是《小紅帽》內頁（小紅帽提著籃子走進森林），孩子的手指正在翻頁；旁邊放一本實體繪本對照質感。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "footnote", "tag": "p", "text": "SGS 實測：380–400 nm 短波長光線阻隔率 96.12%–96.49%（ASTM E903-20）\n報告編號 XMIN2512001622PL02_CN"}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "零干擾系統"},
+          {"kind": "cardDesc", "tag": "p", "text": "沒有廣告\n不開放瀏覽網頁\n也不安裝第三方 App"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B02", "variant": "featureImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B02】LumiqTablet 桌面畫面：只有「故事書庫」「LUMIQ Friends」「ImagiMe」三個圖示，旁邊並排三個打叉的小圖示：廣告、瀏覽器、第三方 App。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "cardTitle", "tag": "h4", "text": "家長專區"},
+          {"kind": "cardDesc", "tag": "p", "text": "家長可以篩選適讀年齡、設定使用時間\n還能看到孩子的閱讀紀錄"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B03", "variant": "featureImage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B03】家長手機上的「家長專區」畫面：年齡篩選、使用時間設定、閱讀紀錄；旁邊的 LumiqTablet 正在播放《三隻小豬》。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B04", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B04】LumiqTablet 橫放，書庫畫面排著經典故事封面：《小紅帽》《三隻小豬》《灰姑娘》《傑克與魔豆》。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Classic Stories"},
+          {"kind": "featureTitle", "tag": "h3", "text": "精選經典故事書庫"},
+          {"kind": "featureDesc", "tag": "p", "text": "提供世界各國的故事書\n每個月都有新書上架\n讓孩子沉浸在故事裡"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B05", "variant": "illustration2", "effect": "rz", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B05】孩子的照片在 LumiqTablet 上變成《小紅帽》的主角，大野狼從樹後探頭；右下角小圖是原本的孩子照片，呈現「我變成故事主角」。"},
+            {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+          ]}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "ImagiMe"},
+          {"kind": "featureTitle", "tag": "h3", "text": "孩子成為故事主角"},
+          {"kind": "featureDesc", "tag": "p", "text": "把孩子和家人的照片放進故事裡\n讓他們成為故事主角\n變成專屬於你們的故事"},
+          {"kind": "learn", "tag": "button", "to": "print", "text": "還能印成實體精裝紀念書：LumiqPrint  →"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B06", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TAB-B06（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "LumiqOriginal"},
+          {"kind": "featureTitle", "tag": "h3", "text": "Lumiq Core Skills™"},
+          {"kind": "featureDesc", "tag": "p", "text": "六項核心能力\n融入孩子愛看的故事\n結合 SEL（社會情緒學習）的概念\n陪孩子在好玩中學習、一起成長\n六位夥伴分別陪孩子練習：理解情緒、自我控制、專注與規劃、記憶、彈性思考\n以及與他人連結"}
+        ]}
+      ]}
+    ]},
+    {"kind": "features", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Retale"},
+          {"kind": "cardTitle", "tag": "h4", "text": "劇情自己選"},
+          {"kind": "cardDesc", "tag": "p", "text": "孩子在故事的每個節點自己做選擇\n創造不同的結局\n就連經典故事\n也會因為選擇不同而有不同的結局"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B07", "variant": "featureImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B07】LumiqTablet 上《小紅帽》走到岔路，畫面下方兩顆按鈕「走大路」「走小路」，大野狼藏在小路旁，孩子的手指正要點選。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"kind": "featureCard", "tag": "div", "children": [
+        {"kind": "featureBody", "tag": "div", "children": [
+          {"kind": "kicker", "tag": "span", "variant": "kicker2", "text": "Custom Voice"},
+          {"kind": "cardTitle", "tag": "h4", "text": "爸媽的聲音\n陪孩子聽故事"},
+          {"kind": "cardDesc", "tag": "p", "text": "家長或任何家人只要錄一次音\n孩子之後讀故事書時\n就能選擇用這位家人的聲音來唸\n就算人在遠方\n也是一種陪伴"}
+        ]},
+        {"kind": "cardMedia", "tag": "div", "children": [
+          {"kind": "featureImage", "tag": "div", "media": "TAB-B08", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-B08】媽媽對著手機錄音（畫面有聲波），孩子窩在沙發用 LumiqTablet 聽《小紅帽》，螢幕標示「用媽媽的聲音朗讀」。"},
+              {"kind": "caption", "tag": "span", "variant": "caption3", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "footnote", "tag": "p", "text": "提醒：錄製他人聲音前\n請先取得本人同意\n聲音由 AI 生成\n聽起來可能和本人略有不同"}
+        ]}
+      ]}
+    ]},
+    {"kind": "feature", "tag": "div", "effect": "rv", "children": [
+      {"kind": "featureLayout", "tag": "div", "variant": "featureLayout2", "children": [
+        {"kind": "illustration", "tag": "div", "media": "TAB-B09", "variant": "illustration3", "effect": "rz", "children": [
+          {"kind": "embeddedLabel", "tag": "span", "effect": "phd", "text": "TAB-B09（圖片已內嵌）"}
+        ]},
+        {"kind": "featureCopy", "tag": "div", "children": [
+          {"kind": "featureTitle", "tag": "h3", "text": "搭配 LumiqOla"},
+          {"kind": "featureDesc", "tag": "p", "text": "LumiqTablet 和 LumiqOla 配對之後\n故事裡的角色會投影到 Ola 上\n陪孩子聊天、一起玩"},
+          {"kind": "learn", "tag": "button", "to": "ola", "text": "認識 LumiqOla →"}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "pairings", "tag": "section", "children": [
+    {"kind": "paired", "tag": "div", "children": [
+      {"kind": "pairIntro", "tag": "div", "children": [
+        {"kind": "pairTitle", "tag": "h2", "text": "LumiqTablet：陪孩子一路長大的學習生態"}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X01", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X01】LumiqTablet 上的 LumiqLesson：NANA 用披薩切片的故事講解分數，孩子在旁邊作答。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "LumiqLesson"},
+            {"kind": "pairBody", "tag": "p", "text": "陪孩子學任何科目\n用生活化的例子一步一步教\n就算爸媽不會第二外語\n有了 LumiqTablet\n孩子還是能一直在第二外語環境裡學習\n數學也用說故事的方式來教"}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "variant": "pairLayout2", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X02", "variant": "pairImage2", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X02】LumiqTablet 螢幕顯示「今天閱讀 10 分鐘，獲得 Q 幣」的動畫，BOBO 在旁邊拍手。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "閱讀獎勵"},
+            {"kind": "pairBody", "tag": "p", "text": "每天使用 LumiqTablet\n就能累積 Q 幣\n拿去換 ImagiMe 專屬故事或專屬配音"}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X03", "variant": "pairImage3", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X03】孩子和爸媽一起在 LumiqTablet 上編寫《小紅帽》的新結局並投稿，旁邊是世界地圖上各地小朋友的作品。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "全球小作家"},
+            {"kind": "pairBody", "tag": "p", "text": "親子一起把點子寫成故事\n還能投稿小作家出版與競賽"}
+          ]}
+        ]}
+      ]},
+      {"kind": "pairRow", "tag": "div", "effect": "rv", "children": [
+        {"kind": "pairLayout", "tag": "div", "variant": "pairLayout2", "children": [
+          {"kind": "pairImage", "tag": "div", "media": "TAB-X04", "variant": "pairImage4", "effect": "rz", "children": [
+            {"kind": "prompt", "tag": "span", "children": [
+              {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-X04】老師在電腦上傳教材，孩子的 LumiqTablet 跳出 KABI 提示：「老師有新教材」。"},
+              {"kind": "caption", "tag": "span", "text": "圖片佔位"}
+            ]}
+          ]},
+          {"kind": "pairCopy", "tag": "div", "children": [
+            {"kind": "pairHeading", "tag": "h3", "text": "老師上傳教材"},
+            {"kind": "pairBody", "tag": "p", "text": "老師可上傳教材\n孩子遇到不會的題目\nLUMIQ Tutor 會用他聽得懂的方式講解"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "callout", "tag": "section", "effect": "rv", "children": [
+    {"kind": "pairing", "tag": "div", "children": [
+      {"kind": "pairingText", "tag": "div", "children": [
+        {"kind": "kicker", "tag": "span", "variant": "kicker3", "text": "故事時間"},
+        {"kind": "pairingTitle", "tag": "span", "text": "孩子和爸媽一起讀故事\n還能把這個故事做成專屬精裝書"}
+      ]},
+      {"kind": "pairingAside", "tag": "div", "children": [
+        {"kind": "pairedProduct", "tag": "div", "media": "TAB-S01", "children": [
+          {"kind": "prompt", "tag": "span", "children": [
+            {"kind": "brief", "tag": "span", "effect": "phd", "text": "【TAB-S01】建議放：LumiqPrint 單品照，螢幕上是 LUMI，讓人一眼認得是哪一個產品。"},
+            {"kind": "caption", "tag": "span", "variant": "caption4", "text": "圖片佔位 · LumiqPrint"}
+          ]}
+        ]},
+        {"kind": "compatible", "tag": "span", "text": "搭配使用"},
+        {"kind": "learn", "tag": "button", "to": "print", "variant": "learn2", "text": "LumiqPrint"}
+      ]}
+    ]}
+  ]},
+  {"kind": "specifications", "tag": "section", "children": [
+    {"kind": "specBrand", "tag": "span", "text": "LumiqTablet"},
+    {"kind": "specTitle", "tag": "h2", "text": "規格"},
+    {"kind": "specs", "tag": "div", "children": [
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "適用年齡"},
+        {"kind": "definition", "tag": "span", "text": "3 歲以上"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "作業系統"},
+        {"kind": "definition", "tag": "span", "text": "Android 16"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "儲存空間"},
+        {"kind": "definition", "tag": "span", "text": "64 GB（可放數千本繪本）"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "擴充容量"},
+        {"kind": "definition", "tag": "span", "text": "microSD up to 1 TB"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "電池續航"},
+        {"kind": "definition", "tag": "span", "text": "最長約 10 小時"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "無線連線"},
+        {"kind": "definition", "tag": "span", "text": "Wi-Fi 2.4/5 GHz; Bluetooth 5.0"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "鏡頭"},
+        {"kind": "definition", "tag": "span", "text": "前鏡頭 5MP、後鏡頭 8MP"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "認證"},
+        {"kind": "definition", "tag": "span", "text": "FCC, CE, TÜV Low Blue Light"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "App"},
+        {"kind": "definition", "tag": "span", "text": "整合於 LUMIQ STUDIO App"}
+      ]},
+      {"kind": "spec", "tag": "div", "children": [
+        {"kind": "term", "tag": "span", "text": "上市時間"},
+        {"kind": "definition", "tag": "span", "text": "預計 2027 年"}
+      ]},
+      {"kind": "rule", "tag": "div", "variant": "rule2"}
+    ]},
+    {"kind": "disclaimer", "tag": "p", "text": "家長安心：無廣告、不開放瀏覽網頁"}
+  ]},
+  {"kind": "faq", "tag": "section", "children": [
+    {"kind": "faqBrand", "tag": "span", "text": "LumiqTablet"},
+    {"kind": "faqTitle", "tag": "h2", "text": "常見問題"},
+    {"kind": "faqItem", "tag": "div", "index": 0, "answer": "3 歲以上", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "適合幾歲使用？"},
+        {"kind": "sign", "tag": "span", "text": "–"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 1, "answer": "給孩子用\n爸媽也能一起讀\n內容和使用時間\n都由家長決定", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "LumiqTablet 適合誰用？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 2, "answer": "沒有廣告\n不開放瀏覽網頁\n也不安裝第三方 App", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "會有廣告或開放上網嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 3, "answer": "可以\n錄下你的聲音\n就算不在身邊\n也能用你的聲音說故事給孩子聽\nPro 方案每月可生成 10 次專屬配音", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "可以用我的聲音說故事嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 4, "answer": "把孩子變成故事主角的專屬故事\nPro 方案每月可生成 5 次", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "ImagiMe 是什麼？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 5, "answer": "可以\nLumiqOla 連動功能包含在 Pro 方案裡", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "可以搭配 LumiqOla 嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "faqItem", "tag": "div", "index": 6, "answer": "還沒開賣\n預計 2027 年上市\n建議售價 NT$18,990\n到頁面最下方訂閱\n上市就通知你", "children": [
+      {"kind": "question", "tag": "button", "children": [
+        {"kind": "questionText", "tag": "span", "text": "現在買得到嗎？"},
+        {"kind": "sign", "tag": "span", "text": "+"}
+      ]}
+    ]},
+    {"kind": "rule", "tag": "div", "variant": "rule2"},
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
+  ]},
+  {"kind": "related", "tag": "section", "children": [
+    {"kind": "relatedWrap", "tag": "div", "children": [
+      {"kind": "relatedTitle", "tag": "h2", "text": "其他 LUMIQ 產品"},
+      {"kind": "recommendations", "tag": "div", "children": [
+        {"kind": "recommendation", "tag": "button", "to": "ola", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-02"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOla"},
+            {"kind": "relatedTag", "tag": "span", "text": "全齡陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "ola-go", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-03", "variant": "relatedImage2"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOlaGo"},
+            {"kind": "relatedTag", "tag": "span", "text": "隨身陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "nest", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-04", "variant": "relatedImage3"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqOrb"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭規劃"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "band", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-05", "variant": "relatedImage4"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqBand"},
+            {"kind": "relatedTag", "tag": "span", "text": "家庭情境感測器"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "toy", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-06", "variant": "relatedImage5"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqToy"},
+            {"kind": "relatedTag", "tag": "span", "text": "聊天陪伴"}
+          ]}
+        ]},
+        {"kind": "recommendation", "tag": "button", "to": "print", "children": [
+          {"kind": "relatedImage", "tag": "span", "media": "PRD-07", "variant": "relatedImage6"},
+          {"kind": "relatedBody", "tag": "span", "children": [
+            {"kind": "relatedName", "tag": "span", "text": "LumiqPrint"},
+            {"kind": "relatedTag", "tag": "span", "text": "珍藏繪本"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  {"kind": "signup", "tag": "section", "children": [
+    {"kind": "signupCard", "tag": "div", "effect": "rv", "children": [
+      {"kind": "ornament", "tag": "span"},
+      {"kind": "signupTitle", "tag": "h2", "text": "新品上市\n第一時間通知你"},
+      {"kind": "form", "tag": "form", "children": [
+        {"kind": "emailLabel", "tag": "label", "text": "電子郵件"},
+        {"kind": "email", "tag": "input", "placeholder": "電子郵件"},
+        {"kind": "join", "tag": "button", "text": "搶先預約"}
+      ]},
+      {"kind": "consent", "tag": "p", "text": "只寄上市消息\n隨時可取消訂閱"}
+    ]}
+  ]}
+]

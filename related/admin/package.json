@@ -1,0 +1,42 @@
+{
+  "name": "lumiq-admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 4250",
+    "start": "next start --hostname 127.0.0.1 --port 4250",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test ../../scripts/tests/admin-boundary.test.mjs ../../scripts/tests/contracts-sync.test.mjs && vitest run",
+    "test:e2e": "playwright test -c playwright.platform.config.ts",
+    "test:boundaries": "node --test ../../scripts/tests/admin-boundary.test.mjs ../../scripts/tests/contracts-sync.test.mjs",
+    "test:e2e:operations": "playwright test -c playwright.operations.config.ts",
+    "test:e2e:catalog": "playwright test -c playwright.catalog.config.ts",
+    "test:e2e:payments": "playwright test -c playwright.payments.config.ts",
+    "test:e2e:orders": "playwright test -c playwright.orders.config.ts",
+    "test:e2e:privacy": "playwright test -c playwright.privacy.config.ts"
+  },
+  "dependencies": {
+    "@formatjs/icu-messageformat-parser": "3.5.17",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.118.0",
+    "next": "16.4.6",
+    "nodemailer": "10.1.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "sharp": "0.35.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "26.6.5",
+    "@types/nodemailer": "8.0.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5"
+  }
+}
